@@ -87,7 +87,15 @@
       "footer": "Conçu et maintenu avec un agent de mise à jour automatique.",
       "updated": "Dernière mise à jour",
       "loading": "Chargement…",
-      "load_error": "Impossible de charger les données du site."
+      "load_error": "Impossible de charger les données du site.",
+      "affiliations_title": "Parcours & réseaux",
+      "back_to_top": "Haut de page",
+      "stats": {
+        "projects": "projets",
+        "publications": "publications",
+        "honors": "distinctions",
+        "languages": "langues"
+      }
     },
     "profile": {
       "name": "Astride Melvin Fokam Ninyim",
@@ -147,6 +155,20 @@
           "label": "Zenodo",
           "url": "https://zenodo.org/search?q=%22Fokam%20Ninyim%22"
         }
+      ],
+      "affiliations": [
+        "UQAC · CYNERGIA / LIARA",
+        "AIMS Afrique du Sud",
+        "Google DeepMind",
+        "Hydro-Québec · CRSNG",
+        "ECMWF Code for Earth",
+        "NeurIPS · Climate Change AI",
+        "Deep Learning Indaba",
+        "AI for Good · UIT",
+        "IBM Quantum",
+        "Imperial College London",
+        "Université de Yaoundé I",
+        "Black in AI"
       ]
     },
     "news": [
@@ -1052,7 +1074,15 @@
       "footer": "Designed and kept up to date by an automated update agent.",
       "updated": "Last updated",
       "loading": "Loading…",
-      "load_error": "Could not load site data."
+      "load_error": "Could not load site data.",
+      "affiliations_title": "Affiliations & networks",
+      "back_to_top": "Back to top",
+      "stats": {
+        "projects": "projects",
+        "publications": "publications",
+        "honors": "honors",
+        "languages": "languages"
+      }
     },
     "profile": {
       "name": "Astride Melvin Fokam Ninyim",
@@ -1112,6 +1142,20 @@
           "label": "Zenodo",
           "url": "https://zenodo.org/search?q=%22Fokam%20Ninyim%22"
         }
+      ],
+      "affiliations": [
+        "UQAC · CYNERGIA / LIARA",
+        "AIMS South Africa",
+        "Google DeepMind",
+        "Hydro-Québec · NSERC",
+        "ECMWF Code for Earth",
+        "NeurIPS · Climate Change AI",
+        "Deep Learning Indaba",
+        "AI for Good · ITU",
+        "IBM Quantum",
+        "Imperial College London",
+        "University of Yaoundé I",
+        "Black in AI"
       ]
     },
     "news": [

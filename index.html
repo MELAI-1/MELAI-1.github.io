@@ -95,11 +95,45 @@
     .seg button[aria-pressed="true"] { background: rgb(var(--ink)); color: rgb(var(--paper)); }
     .chip[aria-pressed="true"] { background: rgb(var(--ink)); color: rgb(var(--paper)); border-color: rgb(var(--ink)); }
     .prose-serif p + p { margin-top: .9em; }
+
+    /* ---------- motion layer ---------- */
+    @keyframes floaty { 0%,100% { transform: translate3d(0,0,0) rotate(var(--r,0deg)); } 50% { transform: translate3d(0,-14px,0) rotate(calc(var(--r,0deg) + 4deg)); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    @keyframes pulseRing { 0% { transform: scale(.9); opacity: .7; } 100% { transform: scale(1.6); opacity: 0; } }
+    .floaty { animation: floaty var(--dur,7s) ease-in-out infinite; animation-delay: var(--delay,0s); }
+    .spin-slow { animation: spin 40s linear infinite; transform-origin: center; transform-box: fill-box; }
+    .parallax { transition: transform .6s cubic-bezier(.2,.7,.2,1); will-change: transform; }
+    .marquee-track { animation: marquee 38s linear infinite; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .marquee { mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); }
+    .badge-float { backdrop-filter: blur(10px); background: rgb(var(--paper) / .82); }
+    .ring-pulse::before { content: ""; position: absolute; inset: -6px; border-radius: 9999px; border: 1px solid rgb(var(--accent) / .5); animation: pulseRing 2.4s ease-out infinite; }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); transition-delay: var(--rd, 0ms); }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    .card-spot { --mx: 50%; --my: 50%; transform-style: preserve-3d; transition: transform .25s ease, border-color .2s, box-shadow .25s; }
+    .card-spot::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+      background: radial-gradient(420px circle at var(--mx) var(--my), rgb(var(--accent) / .10), transparent 45%); }
+    .card-spot:hover::before { opacity: 1; }
+    .reveal.card-spot { transition: opacity .8s cubic-bezier(.2,.7,.2,1) var(--rd,0ms), transform .45s cubic-bezier(.2,.7,.2,1), border-color .2s, box-shadow .25s; }
+
+    #progress { transform-origin: 0 50%; transform: scaleX(0); }
+    #toTop { opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity .3s, transform .3s; }
+    #toTop.show { opacity: 1; pointer-events: auto; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; }
+      .parallax { transform: none !important; }
+    }
   </style>
 </head>
 
 <body class="bg-paper text-ink font-sans antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded focus:bg-ink focus:px-3 focus:py-2 focus:text-paper" data-i18n="skip">Aller au contenu</a>
+
+  <div id="progress" class="fixed inset-x-0 top-0 z-50 h-[2px] bg-accent" aria-hidden="true"></div>
 
   <!-- ============ HEADER ============ -->
   <header class="sticky top-0 z-40 border-b border-line/80 bg-paper/85 backdrop-blur supports-[backdrop-filter]:bg-paper/70">
@@ -149,6 +183,47 @@
     <section id="top" class="relative overflow-hidden">
       <div class="pointer-events-none absolute inset-0 opacity-[.35] dark:opacity-[.18]" aria-hidden="true"
            style="background-image: radial-gradient(rgb(var(--line)) 1px, transparent 1px); background-size: 22px 22px; mask-image: linear-gradient(to bottom, black, transparent 85%);"></div>
+
+      <!-- Living knowledge graph (canvas) + floating research objects -->
+      <div class="pointer-events-none absolute inset-0" aria-hidden="true" style="mask-image: linear-gradient(to bottom, black 70%, transparent);">
+        <canvas id="heroGraph" class="absolute inset-0 h-full w-full"></canvas>
+        <div class="absolute -right-24 -top-24 h-[28rem] w-[28rem] rounded-full bg-accent/10 blur-3xl"></div>
+        <div class="absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-amber-400/10 blur-3xl"></div>
+
+        <!-- globe / Earth observation -->
+        <div class="parallax absolute left-[46%] top-[6%] hidden md:block" data-depth="18">
+          <svg class="floaty h-24 w-24 text-accent/50" style="--dur:9s" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.1">
+            <circle cx="50" cy="50" r="40"/><ellipse cx="50" cy="50" rx="16" ry="40"/><ellipse cx="50" cy="50" rx="31" ry="40"/>
+            <path d="M10 50h80M16 30h68M16 70h68"/>
+            <g class="spin-slow"><ellipse cx="50" cy="50" rx="48" ry="12" transform="rotate(-20 50 50)" stroke-dasharray="3 4"/></g>
+          </svg>
+        </div>
+        <!-- ontology / knowledge graph -->
+        <div class="parallax absolute left-[3%] top-[62%] hidden lg:block" data-depth="-24">
+          <svg class="floaty h-20 w-20 text-ink/35" style="--dur:8s;--delay:-2s;--r:-8deg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M20 75 50 20 82 62 20 75M50 20v35M50 55 82 62M50 55 20 75"/>
+            <circle cx="20" cy="75" r="6" fill="rgb(var(--paper))"/><circle cx="50" cy="20" r="6" fill="rgb(var(--paper))"/>
+            <circle cx="82" cy="62" r="6" fill="rgb(var(--paper))"/><circle cx="50" cy="55" r="4" fill="currentColor"/>
+          </svg>
+        </div>
+        <!-- quantum orbit -->
+        <div class="parallax absolute right-[4%] top-[70%] hidden lg:block" data-depth="30">
+          <svg class="floaty h-24 w-24 text-accent/45" style="--dur:10s;--delay:-4s" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.1">
+            <g class="spin-slow"><ellipse cx="50" cy="50" rx="42" ry="14"/><ellipse cx="50" cy="50" rx="42" ry="14" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="42" ry="14" transform="rotate(120 50 50)"/></g>
+            <circle cx="50" cy="50" r="5" fill="currentColor"/>
+          </svg>
+        </div>
+        <!-- isobars / weather -->
+        <div class="parallax absolute left-[60%] top-[86%] hidden md:block" data-depth="-14">
+          <svg class="floaty h-14 w-36 text-ink/25" style="--dur:11s;--delay:-1s" viewBox="0 0 160 60" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M2 40c20-24 40-24 60 0s40 24 60 0 24-20 36-14"/><path d="M2 52c20-24 40-24 60 0s40 24 60 0 24-20 36-14" opacity=".6"/>
+          </svg>
+        </div>
+        <!-- small sparks -->
+        <span class="parallax absolute left-[38%] top-[48%] hidden h-2 w-2 rotate-45 bg-accent/60 lg:block" data-depth="40"></span>
+        <span class="parallax absolute left-[8%] top-[18%] hidden h-1.5 w-1.5 rounded-full bg-amber-500/70 md:block" data-depth="-35"></span>
+        <span class="parallax absolute right-[38%] top-[12%] hidden h-3 w-3 rounded-full border border-ink/30 md:block" data-depth="26"></span>
+      </div>
       <div class="relative mx-auto grid max-w-page gap-12 px-4 pb-16 pt-12 sm:px-6 md:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-24">
         <div class="lg:col-span-7">
           <p class="font-mono text-xs uppercase tracking-[.2em] text-accent" data-i18n="eyebrow">Chercheur · Entrepreneur</p>
@@ -171,16 +246,26 @@
         </div>
 
         <aside class="lg:col-span-5">
-          <figure class="relative mx-auto max-w-sm lg:ml-auto">
-            <div class="absolute -inset-3 -z-0 rounded-[1.75rem] border border-line" aria-hidden="true"></div>
-            <img id="avatar" src="https://avatars.githubusercontent.com/u/195753139?v=4" alt="Astride Melvin Fokam Ninyim"
-                 class="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-[0_30px_60px_-30px_rgba(17,24,39,.45)] grayscale-[15%]" width="460" height="575" />
-            <figcaption class="relative mt-4 flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted">
+          <figure class="relative mx-auto max-w-[19rem] sm:max-w-sm lg:ml-auto">
+            <!-- rotating orbit around the portrait -->
+            <svg class="spin-slow pointer-events-none absolute -inset-10 h-[calc(100%+5rem)] w-[calc(100%+5rem)] text-line" viewBox="0 0 200 240" fill="none" aria-hidden="true" style="animation-duration:70s">
+              <ellipse cx="100" cy="120" rx="96" ry="116" stroke="currentColor" stroke-dasharray="2 6"/>
+              <circle cx="100" cy="4" r="3" fill="rgb(var(--accent))"/>
+              <circle cx="196" cy="120" r="2" fill="rgb(var(--ink) / .5)"/>
+            </svg>
+            <div class="parallax relative" data-depth="-8">
+              <div class="absolute -inset-3 rounded-[1.75rem] border border-line" aria-hidden="true"></div>
+              <img id="avatar" src="https://avatars.githubusercontent.com/u/195753139?v=4" alt="Astride Melvin Fokam Ninyim"
+                   class="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-[0_30px_60px_-30px_rgba(17,24,39,.45)] grayscale-[15%]" width="460" height="575" />
+            </div>
+            <!-- floating highlight badges (filled by app.js) -->
+            <ul id="floatBadges" class="pointer-events-none absolute inset-0"></ul>
+            <figcaption class="relative mt-5 flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted">
               <span id="heroLocation"></span>
-              <span class="inline-flex items-center gap-1.5"><span class="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500"></span>PhD · UQAC</span>
+              <span class="inline-flex items-center gap-1.5"><span class="relative ring-pulse h-1.5 w-1.5 rounded-full bg-emerald-500"></span>PhD · UQAC</span>
             </figcaption>
           </figure>
-          <dl id="highlights" class="mx-auto mt-8 grid max-w-sm grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line lg:ml-auto"></dl>
+          <dl id="stats" class="mx-auto mt-8 grid max-w-sm grid-cols-4 gap-px overflow-hidden rounded-xl border border-line bg-line lg:ml-auto"></dl>
         </aside>
 
         <div class="lg:col-span-12">
@@ -188,6 +273,16 @@
             <h2 class="shrink-0 font-mono text-xs uppercase tracking-[.2em] text-muted" data-i18n="interests_title">Axes de recherche</h2>
             <ul id="interests" class="flex flex-wrap gap-2"></ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AFFILIATIONS MARQUEE ============ -->
+    <section class="border-t border-line py-6" aria-labelledby="affTitle">
+      <div class="mx-auto flex max-w-page flex-col gap-3 px-4 sm:flex-row sm:items-center sm:gap-8 sm:px-6">
+        <h2 id="affTitle" class="shrink-0 font-mono text-[11px] uppercase tracking-[.2em] text-muted" data-i18n="affiliations_title"></h2>
+        <div class="marquee relative flex-1 overflow-hidden">
+          <ul id="marquee" class="marquee-track flex w-max items-center gap-10 whitespace-nowrap font-serif text-lg text-ink/60"></ul>
         </div>
       </div>
     </section>
@@ -316,6 +411,10 @@
       <div id="caseBody" class="overflow-y-auto px-5 pb-10 pt-6 sm:px-8"></div>
     </article>
   </dialog>
+
+  <a id="toTop" href="#top" class="fixed bottom-5 right-5 z-40 grid h-11 w-11 place-items-center rounded-full border border-line bg-paper/90 text-ink shadow-lg backdrop-blur transition hover:border-ink" data-i18n-aria="back_to_top" aria-label="Haut de page">
+    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+  </a>
 
   <noscript>
     <p style="padding:2rem;font-family:Georgia,serif">Ce site nécessite JavaScript. / This site requires JavaScript. — <a href="cv/CV_Astride_Fokam_FR.pdf">CV (FR)</a> · <a href="cv/CV_Astride_Fokam_EN.pdf">Resume (EN)</a> · <a href="https://github.com/MELAI-1">GitHub</a></p>
