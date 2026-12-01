@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Astride Melvin Fokam Ninyim — Chercheur & Entrepreneur / Researcher & Entrepreneur</title>
+  <meta name="description" content="Astride Melvin Fokam Ninyim — chercheur en IA pour la science et entrepreneur / AI for Science researcher and entrepreneur." />
+  <meta name="author" content="Astride Melvin Fokam Ninyim" />
+  <meta property="og:title" content="Astride Melvin Fokam Ninyim — Researcher & Entrepreneur" />
+  <meta property="og:description" content="Weather & geospatial foundation models, edge AI, ontologies and cyber-physical systems security." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/195753139?v=4" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0B0F17" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111827'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' text-anchor='middle' fill='%23FAF9F6'%3EAM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Theme bootstrap (avoids a flash of the wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            paper: 'rgb(var(--paper) / <alpha-value>)',
+            surface: 'rgb(var(--surface) / <alpha-value>)',
+            ink: 'rgb(var(--ink) / <alpha-value>)',
+            muted: 'rgb(var(--muted) / <alpha-value>)',
+            line: 'rgb(var(--line) / <alpha-value>)',
+            accent: 'rgb(var(--accent) / <alpha-value>)',
+            'accent-soft': 'rgb(var(--accent-soft) / <alpha-value>)'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+          },
+          maxWidth: { page: '72rem' }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --paper: 250 249 246;      /* #FAF9F6 */
+      --surface: 255 255 255;
+      --ink: 17 24 39;           /* #111827 */
+      --muted: 75 85 99;
+      --line: 229 226 218;
+      --accent: 29 78 216;       /* #1D4ED8 */
+      --accent-soft: 219 228 252;
+    }
+    .dark {
+      --paper: 11 15 23;
+      --surface: 17 24 39;
+      --ink: 229 231 235;
+      --muted: 156 163 175;
+      --line: 38 46 61;
+      --accent: 96 165 250;
+      --accent-soft: 23 37 84;
+    }
+    html { background: rgb(var(--paper)); }
+    body { font-feature-settings: "ss01", "cv11"; text-rendering: optimizeLegibility; }
+    section[id] { scroll-margin-top: 5.5rem; }
+    ::selection { background: rgb(var(--accent) / .18); }
+    .hairline { background-image: linear-gradient(to right, rgb(var(--line)), rgb(var(--line))); background-size: 100% 1px; background-repeat: no-repeat; background-position: bottom; }
+    dialog::backdrop { background: rgb(11 15 23 / .55); backdrop-filter: blur(3px); }
+    dialog[open] { animation: rise .22s ease-out; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .fade-in { animation: fade .35s ease-out both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    .nav-link[aria-current="true"] { color: rgb(var(--ink)); }
+    .nav-link[aria-current="true"]::after { transform: scaleX(1); }
+    .nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: rgb(var(--accent)); transform: scaleX(0); transition: transform .2s; }
+    .seg button[aria-pressed="true"] { background: rgb(var(--ink)); color: rgb(var(--paper)); }
+    .chip[aria-pressed="true"] { background: rgb(var(--ink)); color: rgb(var(--paper)); border-color: rgb(var(--ink)); }
+    .prose-serif p + p { margin-top: .9em; }
+  </style>
+</head>
+
+<body class="bg-paper text-ink font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded focus:bg-ink focus:px-3 focus:py-2 focus:text-paper" data-i18n="skip">Aller au contenu</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-40 border-b border-line/80 bg-paper/85 backdrop-blur supports-[backdrop-filter]:bg-paper/70">
+    <div class="mx-auto flex h-16 max-w-page items-center justify-between gap-4 px-4 sm:px-6">
+      <a href="#top" class="group flex items-baseline gap-2" aria-label="Astride Melvin Fokam Ninyim">
+        <span class="font-serif text-2xl font-semibold tracking-tight">AMFN</span>
+        <span class="hidden h-1.5 w-1.5 rounded-full bg-accent sm:inline-block"></span>
+      </a>
+
+      <nav class="hidden lg:block" aria-label="Main">
+        <ul class="flex items-center gap-7 text-sm text-muted">
+          <li><a class="nav-link relative transition hover:text-ink" href="#news" data-i18n="nav.news">Actualités</a></li>
+          <li><a class="nav-link relative transition hover:text-ink" href="#projects" data-i18n="nav.projects">Projets</a></li>
+          <li><a class="nav-link relative transition hover:text-ink" href="#publications" data-i18n="nav.publications">Publications</a></li>
+          <li><a class="nav-link relative transition hover:text-ink" href="#journey" data-i18n="nav.journey">Parcours</a></li>
+          <li><a class="nav-link relative transition hover:text-ink" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <div class="seg flex overflow-hidden rounded-full border border-line font-mono text-xs" role="group" data-i18n-aria="lang_label" aria-label="Langue">
+          <button type="button" data-lang="fr" class="px-3 py-1.5 transition hover:bg-line/60" aria-pressed="true" lang="fr">FR</button>
+          <button type="button" data-lang="en" class="px-3 py-1.5 transition hover:bg-line/60" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <button id="themeToggle" type="button" class="grid h-9 w-9 place-items-center rounded-full border border-line text-muted transition hover:text-ink" data-i18n-aria="theme_toggle" aria-label="Basculer le mode sombre">
+          <svg class="h-4 w-4 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="hidden h-4 w-4 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button id="menuToggle" type="button" class="grid h-9 w-9 place-items-center rounded-full border border-line text-muted lg:hidden" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menu" aria-label="Menu">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="hidden border-t border-line lg:hidden" aria-label="Mobile">
+      <ul class="mx-auto grid max-w-page gap-1 px-4 py-3 text-base">
+        <li><a class="block rounded px-2 py-2 hover:bg-line/50" href="#news" data-i18n="nav.news">Actualités</a></li>
+        <li><a class="block rounded px-2 py-2 hover:bg-line/50" href="#projects" data-i18n="nav.projects">Projets</a></li>
+        <li><a class="block rounded px-2 py-2 hover:bg-line/50" href="#publications" data-i18n="nav.publications">Publications</a></li>
+        <li><a class="block rounded px-2 py-2 hover:bg-line/50" href="#journey" data-i18n="nav.journey">Parcours</a></li>
+        <li><a class="block rounded px-2 py-2 hover:bg-line/50" href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="top" class="relative overflow-hidden">
+      <div class="pointer-events-none absolute inset-0 opacity-[.35] dark:opacity-[.18]" aria-hidden="true"
+           style="background-image: radial-gradient(rgb(var(--line)) 1px, transparent 1px); background-size: 22px 22px; mask-image: linear-gradient(to bottom, black, transparent 85%);"></div>
+      <div class="relative mx-auto grid max-w-page gap-12 px-4 pb-16 pt-12 sm:px-6 md:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-24">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-xs uppercase tracking-[.2em] text-accent" data-i18n="eyebrow">Chercheur · Entrepreneur</p>
+          <h1 id="heroName" class="mt-4 font-serif text-[2.6rem] font-medium leading-[1.02] tracking-tight sm:text-6xl lg:text-[4.4rem]">Astride Melvin Fokam Ninyim</h1>
+          <p id="heroRole" class="mt-5 text-sm font-medium text-muted sm:text-base"></p>
+          <p id="heroHeadline" class="mt-6 max-w-2xl font-serif text-2xl italic leading-snug text-ink/90 sm:text-[1.7rem]"></p>
+          <p id="heroBio" class="mt-6 max-w-2xl text-[15px] leading-relaxed text-muted sm:text-base"></p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a id="cvBtn" href="cv/CV_Astride_Fokam_FR.pdf" download class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-paper transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+              <span data-i18n="download_cv">Télécharger le CV</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-ink/80 px-5 py-3 text-sm font-semibold transition hover:bg-ink hover:text-paper">
+              <span data-i18n="contact_me">Me contacter</span>
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+            </a>
+          </div>
+          <ul id="heroLinks" class="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs text-muted"></ul>
+        </div>
+
+        <aside class="lg:col-span-5">
+          <figure class="relative mx-auto max-w-sm lg:ml-auto">
+            <div class="absolute -inset-3 -z-0 rounded-[1.75rem] border border-line" aria-hidden="true"></div>
+            <img id="avatar" src="https://avatars.githubusercontent.com/u/195753139?v=4" alt="Astride Melvin Fokam Ninyim"
+                 class="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-[0_30px_60px_-30px_rgba(17,24,39,.45)] grayscale-[15%]" width="460" height="575" />
+            <figcaption class="relative mt-4 flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted">
+              <span id="heroLocation"></span>
+              <span class="inline-flex items-center gap-1.5"><span class="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500"></span>PhD · UQAC</span>
+            </figcaption>
+          </figure>
+          <dl id="highlights" class="mx-auto mt-8 grid max-w-sm grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line lg:ml-auto"></dl>
+        </aside>
+
+        <div class="lg:col-span-12">
+          <div class="flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-baseline sm:gap-6">
+            <h2 class="shrink-0 font-mono text-xs uppercase tracking-[.2em] text-muted" data-i18n="interests_title">Axes de recherche</h2>
+            <ul id="interests" class="flex flex-wrap gap-2"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWS ============ -->
+    <section id="news" class="border-t border-line bg-surface/60">
+      <div class="mx-auto max-w-page px-4 py-16 sm:px-6 lg:py-24">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <header class="lg:col-span-4">
+            <p class="font-mono text-xs uppercase tracking-[.2em] text-accent" data-i18n="news_kicker"></p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl" data-i18n="news_title"></h2>
+            <p class="mt-4 max-w-sm text-muted" data-i18n="news_lead"></p>
+          </header>
+          <ol id="newsList" class="relative lg:col-span-8"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="border-t border-line">
+      <div class="mx-auto max-w-page px-4 py-16 sm:px-6 lg:py-24">
+        <header class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-[.2em] text-accent" data-i18n="projects_kicker"></p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl" data-i18n="projects_title"></h2>
+            <p class="mt-4 max-w-xl text-muted" data-i18n="projects_lead"></p>
+          </div>
+          <div id="projectFilters" class="flex flex-wrap gap-2" role="group">
+            <button type="button" class="chip rounded-full border border-line px-4 py-2 text-sm transition hover:border-ink" data-filter="all" aria-pressed="true" data-i18n="filter_all">Tout</button>
+            <button type="button" class="chip rounded-full border border-line px-4 py-2 text-sm transition hover:border-ink" data-filter="research" aria-pressed="false" data-i18n="filter_research">Recherche & R&D</button>
+            <button type="button" class="chip rounded-full border border-line px-4 py-2 text-sm transition hover:border-ink" data-filter="venture" aria-pressed="false" data-i18n="filter_venture">Entrepreneuriat</button>
+          </div>
+        </header>
+        <div id="projectGrid" class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications" class="border-t border-line bg-surface/60">
+      <div class="mx-auto max-w-page px-4 py-16 sm:px-6 lg:py-24">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <header class="lg:col-span-4">
+            <p class="font-mono text-xs uppercase tracking-[.2em] text-accent" data-i18n="pubs_kicker"></p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl" data-i18n="pubs_title"></h2>
+            <p class="mt-4 max-w-sm text-muted" data-i18n="pubs_lead"></p>
+          </header>
+          <ol id="pubList" class="divide-y divide-line border-y border-line lg:col-span-8"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section id="journey" class="border-t border-line">
+      <div class="mx-auto max-w-page px-4 py-16 sm:px-6 lg:py-24">
+        <header class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-[.2em] text-accent" data-i18n="journey_kicker"></p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl" data-i18n="journey_title"></h2>
+            <p class="mt-4 max-w-xl text-muted" data-i18n="journey_lead"></p>
+          </div>
+          <div id="timelineFilters" class="flex flex-wrap gap-2" role="group"></div>
+        </header>
+
+        <ol id="timeline" class="relative mt-12 border-l border-line pl-6 sm:ml-[8.5rem] sm:pl-8"></ol>
+
+        <div class="mt-20 grid gap-10 border-t border-line pt-12 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <h3 class="font-serif text-3xl font-medium tracking-tight" data-i18n="skills_title"></h3>
+            <div id="skills" class="mt-6 grid gap-6 sm:grid-cols-2"></div>
+          </div>
+          <div class="lg:col-span-4">
+            <h3 class="font-serif text-3xl font-medium tracking-tight" data-i18n="languages_title"></h3>
+            <ul id="languages" class="mt-6 divide-y divide-line border-y border-line"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="border-t border-line bg-ink text-paper dark:bg-surface dark:text-ink">
+      <div class="mx-auto max-w-page px-4 py-16 sm:px-6 lg:py-24">
+        <div class="grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <p class="font-mono text-xs uppercase tracking-[.2em] text-[rgb(147_175_250)] dark:text-accent" data-i18n="contact_kicker"></p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-6xl" data-i18n="contact_title"></h2>
+            <p id="contactIntro" class="mt-6 max-w-md opacity-80"></p>
+            <a id="emailLink" href="#" class="mt-8 inline-block break-all font-serif text-2xl underline decoration-1 underline-offset-[6px] transition hover:opacity-80 sm:text-3xl"></a>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a id="emailBtn" href="#" class="inline-flex items-center gap-2 rounded-full bg-paper px-5 py-3 text-sm font-semibold text-ink transition hover:opacity-90 dark:bg-ink dark:text-paper">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <span data-i18n="write_me"></span>
+              </a>
+              <button id="copyEmail" type="button" class="inline-flex items-center gap-2 rounded-full border border-white/25 dark:border-line px-5 py-3 text-sm font-semibold opacity-90 transition hover:opacity-100">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+                <span id="copyLabel" data-i18n="copy_email"></span>
+              </button>
+              <a id="cvBtn2" href="cv/CV_Astride_Fokam_FR.pdf" download class="inline-flex items-center gap-2 rounded-full border border-white/25 dark:border-line px-5 py-3 text-sm font-semibold opacity-90 transition hover:opacity-100">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+                <span data-i18n="download_cv"></span>
+              </a>
+            </div>
+            <ul id="contactLinks" class="mt-8 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs opacity-80"></ul>
+          </div>
+          <div id="contactCards" class="grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:col-span-7 dark:border-line dark:bg-line"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line">
+    <div class="mx-auto flex max-w-page flex-col gap-2 px-4 py-8 font-mono text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <p>© <span id="year"></span> Astride Melvin Fokam Ninyim · <span data-i18n="footer"></span></p>
+      <p><span data-i18n="updated"></span> : <time id="lastUpdated"></time></p>
+    </div>
+  </footer>
+
+  <!-- ============ CASE STUDY MODAL ============ -->
+  <dialog id="caseModal" class="m-0 h-full max-h-none w-full max-w-none bg-transparent p-0 backdrop:bg-transparent sm:m-auto sm:h-auto sm:max-h-[90vh] sm:max-w-3xl sm:rounded-2xl" aria-labelledby="caseTitle">
+    <article class="relative flex h-full flex-col overflow-hidden bg-paper text-ink sm:max-h-[90vh] sm:rounded-2xl sm:border sm:border-line">
+      <div class="flex items-center justify-between border-b border-line px-5 py-3 sm:px-8">
+        <p id="caseMeta" class="font-mono text-[11px] uppercase tracking-wider text-muted"></p>
+        <button id="caseClose" type="button" class="grid h-9 w-9 place-items-center rounded-full border border-line text-muted transition hover:text-ink" data-i18n-aria="close" aria-label="Fermer">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div id="caseBody" class="overflow-y-auto px-5 pb-10 pt-6 sm:px-8"></div>
+    </article>
+  </dialog>
+
+  <noscript>
+    <p style="padding:2rem;font-family:Georgia,serif">Ce site nécessite JavaScript. / This site requires JavaScript. — <a href="cv/CV_Astride_Fokam_FR.pdf">CV (FR)</a> · <a href="cv/CV_Astride_Fokam_EN.pdf">Resume (EN)</a> · <a href="https://github.com/MELAI-1">GitHub</a></p>
+  </noscript>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
