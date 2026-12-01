@@ -93,12 +93,43 @@
         ${icon(l.id, 'h-3.5 w-3.5')}<span>${esc(l.label)}</span></a></li>`).join('') +
       `<li><a class="inline-flex items-center gap-1.5 transition hover:text-accent" href="mailto:${esc(p.email)}">${icon('mail', 'h-3.5 w-3.5')}<span>${esc(p.email)}</span></a></li>`;
 
-    $('#highlights').innerHTML = (p.highlights || []).map((h) => `
-      <div class="bg-paper p-4">
-        <dt class="sr-only">${esc(h.label)}</dt>
-        <dd class="font-serif text-xl font-medium leading-tight">${esc(h.value)}</dd>
-        <dd class="mt-1 text-xs leading-snug text-muted">${esc(h.label)}</dd>
+    // Floating highlight badges around the portrait
+    const BADGE_POS = [
+      { cls: '-left-5 top-6 sm:-left-14', depth: 22, dur: 6.5, delay: 0 },
+      { cls: '-right-4 top-[64%] sm:top-[38%] sm:-right-12', depth: -18, dur: 7.5, delay: -2 },
+      { cls: '-left-3 bottom-20 sm:-left-16', depth: 14, dur: 8, delay: -4 },
+      { cls: 'hidden sm:block -right-2 -top-5 sm:-right-6', depth: -26, dur: 7, delay: -1 }
+    ];
+    $('#floatBadges').innerHTML = (p.highlights || []).slice(0, 4).map((h, i) => {
+      const pos = BADGE_POS[i];
+      return `
+      <li class="parallax absolute ${pos.cls}" data-depth="${pos.depth}">
+        <div class="floaty badge-float max-w-[9.5rem] sm:max-w-[11rem] rounded-xl border border-line px-3.5 py-2.5 shadow-[0_14px_30px_-18px_rgba(17,24,39,.5)]" style="--dur:${pos.dur}s;--delay:${pos.delay}s">
+          <p class="flex items-center gap-1.5 font-serif text-[15px] font-semibold leading-tight">
+            <span class="h-1.5 w-1.5 shrink-0 rounded-full ${i % 2 ? 'bg-amber-500' : 'bg-accent'}"></span>${esc(h.value)}</p>
+          <p class="mt-0.5 text-[11px] leading-snug text-muted">${esc(h.label)}</p>
+        </div>
+      </li>`;
+    }).join('');
+
+    // Animated counters (computed from the data, so they stay true after agent updates)
+    const D = L();
+    const stats = [
+      ['projects', D.projects.length],
+      ['publications', D.publications.length],
+      ['honors', D.timeline.filter((e) => e.type === 'honor').length],
+      ['languages', D.languages.length]
+    ];
+    $('#stats').innerHTML = stats.map(([k, n]) => `
+      <div class="bg-paper px-2 py-4 text-center">
+        <dd class="font-serif text-3xl font-medium leading-none"><span data-count="${n}">${n}</span></dd>
+        <dt class="mt-1.5 font-mono text-[10px] uppercase tracking-wider text-muted">${esc(t('stats.' + k))}</dt>
       </div>`).join('');
+
+    // Affiliations marquee (list duplicated for a seamless loop)
+    const aff = p.affiliations || [];
+    const row = aff.map((a) => `<li class="flex items-center gap-10">${esc(a)}<span class="h-1 w-1 rounded-full bg-accent/60" aria-hidden="true"></span></li>`).join('');
+    $('#marquee').innerHTML = row + row.replace(/<li /g, '<li aria-hidden="true" ');
 
     $('#interests').innerHTML = (p.interests || []).map((i) => `
       <li class="rounded-full border border-line bg-surface/70 px-3 py-1 text-[13px] text-ink/80">${esc(i)}</li>`).join('');
@@ -108,7 +139,7 @@
   function renderNews() {
     const items = [...L().news].sort((a, b) => sortKey(b.date).localeCompare(sortKey(a.date)));
     $('#newsList').innerHTML = items.map((n, i) => `
-      <li class="fade-in grid gap-2 border-t border-line py-6 first:border-t-0 first:pt-0 sm:grid-cols-[9rem_1fr] sm:gap-6" style="animation-delay:${i * 40}ms">
+      <li class="reveal grid gap-2 border-t border-line py-6 first:border-t-0 first:pt-0 sm:grid-cols-[9rem_1fr] sm:gap-6" style="--rd:${Math.min(i, 8) * 40}ms">
         <div class="flex items-center gap-3 sm:block">
           <time class="font-mono text-xs text-muted" datetime="${esc(n.date)}">${fmtDate(n.date)}</time>
           ${n.tag ? `<span class="inline-block rounded bg-accent-soft px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-accent sm:mt-2">${esc(n.tag)}</span>` : ''}
@@ -136,7 +167,7 @@
     $('#projectGrid').innerHTML = list.map((p, i) => {
       const isR = p.category === 'research';
       return `
-      <article class="fade-in group relative flex flex-col rounded-2xl border border-line bg-surface p-6 transition hover:-translate-y-0.5 hover:border-ink/40 hover:shadow-[0_18px_40px_-24px_rgba(17,24,39,.35)]" style="animation-delay:${i * 35}ms">
+      <article class="reveal card-spot group relative flex flex-col rounded-2xl border border-line bg-surface p-6 hover:border-ink/40 hover:shadow-[0_18px_40px_-24px_rgba(17,24,39,.35)]" style="--rd:${Math.min(i, 8) * 35}ms">
         <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider">
           <span class="inline-flex items-center gap-1.5 ${isR ? 'text-accent' : 'text-amber-700 dark:text-amber-400'}">
             <span class="h-1.5 w-1.5 rounded-full ${isR ? 'bg-accent' : 'bg-amber-600 dark:bg-amber-400'}"></span>${esc(t(isR ? 'cat_research' : 'cat_venture'))}
@@ -260,7 +291,7 @@
       .sort((a, b) => sortKey(b.start).localeCompare(sortKey(a.start)));
 
     $('#timeline').innerHTML = items.map((e, i) => `
-      <li class="fade-in relative pb-10 last:pb-0" style="animation-delay:${i * 25}ms">
+      <li class="reveal relative pb-10 last:pb-0" style="--rd:${Math.min(i, 8) * 25}ms">
         <span class="absolute -left-[1.84rem] top-1.5 h-2.5 w-2.5 rounded-full ring-4 ring-paper sm:-left-[2.34rem] ${TL_DOT[e.type] || 'bg-muted'}" aria-hidden="true"></span>
         <p class="font-mono text-xs text-muted sm:absolute sm:-left-[11rem] sm:top-0.5 sm:w-[8rem] sm:text-right">${period(e)}</p>
         <p class="mt-1 font-mono text-[10.5px] uppercase tracking-wider text-muted sm:mt-0">${esc(t('tl_types.' + e.type))}</p>
@@ -322,6 +353,202 @@
     renderContact();
     renderFooter();
     if (state.openProject && modal().open) renderCase(state.openProject);
+    refreshMotion();
+  }
+
+  /* =======================================================================
+     MOTION LAYER — living graph, floating objects, parallax, reveals,
+     counters, card spotlight, scroll progress. Honors reduced motion.
+     ======================================================================= */
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia('(pointer: fine)').matches;
+  let revealObserver = null;
+  let counterObserver = null;
+
+  function refreshMotion() {
+    // Mark generic blocks for reveal (static headers, publications, contact cards, skills)
+    $$('main section header, #pubList > li, #contactCards > div, #skills > div, #languages > li, #stats')
+      .forEach((el) => el.classList.add('reveal'));
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      $$('.reveal').forEach((el) => el.classList.add('is-visible'));
+    } else {
+      revealObserver ??= new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) { en.target.classList.add('is-visible'); revealObserver.unobserve(en.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      $$('.reveal:not(.is-visible)').forEach((el) => revealObserver.observe(el));
+    }
+
+    // Counters
+    const counters = $$('[data-count]');
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+    counterObserver ??= new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        counterObserver.unobserve(en.target);
+        const el = en.target;
+        const end = +el.dataset.count;
+        const t0 = performance.now();
+        const step = (now) => {
+          const k = Math.min(1, (now - t0) / 1200);
+          el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3)));
+          if (k < 1) requestAnimationFrame(step);
+        };
+        el.textContent = '0';
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    counters.forEach((c) => counterObserver.observe(c));
+  }
+
+  /** Hero background: a slowly drifting knowledge graph that reacts to the cursor. */
+  function initGraph() {
+    const canvas = $('#heroGraph');
+    const hero = $('#top');
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext('2d');
+    let w = 0, h = 0, dpr = 1, nodes = [], running = false, visible = true, raf = 0;
+    const mouse = { x: -9999, y: -9999 };
+    let colors = { ink: '17,24,39', accent: '29,78,216' };
+
+    const readColors = () => {
+      const cs = getComputedStyle(document.documentElement);
+      colors = {
+        ink: cs.getPropertyValue('--ink').trim().split(/\s+/).join(','),
+        accent: cs.getPropertyValue('--accent').trim().split(/\s+/).join(',')
+      };
+    };
+
+    const resize = () => {
+      const r = hero.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = r.width; h = r.height;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const target = Math.max(22, Math.min(70, Math.round((w * h) / 17000)));
+      while (nodes.length < target) {
+        nodes.push({
+          x: Math.random() * w, y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.22, vy: (Math.random() - 0.5) * 0.22,
+          r: Math.random() * 1.4 + 0.9, hub: Math.random() < 0.14
+        });
+      }
+      nodes.length = target;
+      if (!running) draw();
+    };
+
+    const LINK = 128;
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dx = a.x - b.x, dy = a.y - b.y, d = Math.hypot(dx, dy);
+          if (d < LINK) {
+            const hub = a.hub || b.hub;
+            ctx.strokeStyle = `rgba(${hub ? colors.accent : colors.ink},${(1 - d / LINK) * (hub ? 0.28 : 0.14)})`;
+            ctx.lineWidth = hub ? 0.9 : 0.6;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+        const md = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+        if (md < 170) {
+          ctx.strokeStyle = `rgba(${colors.accent},${(1 - md / 170) * 0.45})`;
+          ctx.lineWidth = 0.8;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+        }
+      }
+      for (const n of nodes) {
+        ctx.fillStyle = `rgba(${n.hub ? colors.accent : colors.ink},${n.hub ? 0.75 : 0.32})`;
+        ctx.beginPath(); ctx.arc(n.x, n.y, n.hub ? n.r + 1.1 : n.r, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+
+    function tick() {
+      if (!running) return;
+      for (const n of nodes) {
+        const dx = mouse.x - n.x, dy = mouse.y - n.y, d = Math.hypot(dx, dy);
+        if (d < 170 && d > 1) { n.vx += (dx / d) * 0.006; n.vy += (dy / d) * 0.006; }
+        n.vx *= 0.995; n.vy *= 0.995;
+        const sp = Math.hypot(n.vx, n.vy);
+        if (sp < 0.06) { n.vx += (Math.random() - 0.5) * 0.02; n.vy += (Math.random() - 0.5) * 0.02; }
+        n.x += n.vx; n.y += n.vy;
+        if (n.x < -10) n.x = w + 10; else if (n.x > w + 10) n.x = -10;
+        if (n.y < -10) n.y = h + 10; else if (n.y > h + 10) n.y = -10;
+      }
+      draw();
+      raf = requestAnimationFrame(tick);
+    }
+    const start = () => { if (!running && visible && !document.hidden && !reduceMotion) { running = true; raf = requestAnimationFrame(tick); } };
+    const stop = () => { running = false; cancelAnimationFrame(raf); };
+
+    readColors();
+    resize();
+    new ResizeObserver(resize).observe(hero);
+    new MutationObserver(() => { readColors(); if (!running) draw(); })
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    new IntersectionObserver(([en]) => { visible = en.isIntersecting; visible ? start() : stop(); }).observe(hero);
+    document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
+    hero.addEventListener('pointermove', (e) => {
+      const r = hero.getBoundingClientRect();
+      mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+    });
+    hero.addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; });
+    start();
+  }
+
+  /** Mouse parallax for floating objects + 3D tilt / spotlight on project cards. */
+  function initPointerEffects() {
+    if (reduceMotion || !finePointer) return;
+    const hero = $('#top');
+    let px = 0, py = 0, queued = false;
+    hero.addEventListener('pointermove', (e) => {
+      px = e.clientX / window.innerWidth - 0.5;
+      py = e.clientY / window.innerHeight - 0.5;
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        $$('#top .parallax').forEach((el) => {
+          const d = +el.dataset.depth || 0;
+          el.style.transform = `translate3d(${(px * d).toFixed(1)}px, ${(py * d).toFixed(1)}px, 0)`;
+        });
+      });
+    });
+    hero.addEventListener('pointerleave', () => $$('#top .parallax').forEach((el) => { el.style.transform = ''; }));
+
+    const grid = $('#projectGrid');
+    grid.addEventListener('pointermove', (e) => {
+      const card = e.target.closest('.card-spot');
+      if (!card) return;
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--mx', `${x * 100}%`);
+      card.style.setProperty('--my', `${y * 100}%`);
+      card.style.transform = `perspective(900px) rotateX(${((0.5 - y) * 5).toFixed(2)}deg) rotateY(${((x - 0.5) * 6).toFixed(2)}deg) translateY(-3px)`;
+    });
+    grid.addEventListener('pointerout', (e) => {
+      const card = e.target.closest('.card-spot');
+      if (card && !card.contains(e.relatedTarget)) card.style.transform = '';
+    });
+  }
+
+  /** Reading-progress bar and back-to-top button. */
+  function initScrollUI() {
+    const bar = $('#progress');
+    const top = $('#toTop');
+    let queued = false;
+    const update = () => {
+      queued = false;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const k = max > 0 ? window.scrollY / max : 0;
+      bar.style.transform = `scaleX(${k})`;
+      top.classList.toggle('show', window.scrollY > window.innerHeight * 0.8);
+    };
+    window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
   }
 
   /* ---------- language & theme ---------- */
@@ -366,6 +593,7 @@
       if (!b) return;
       state.projectFilter = b.dataset.filter;
       renderProjects();
+      refreshMotion();
     });
     $('#projectGrid').addEventListener('click', (e) => {
       const b = e.target.closest('[data-open]');
@@ -376,6 +604,7 @@
       if (!b) return;
       state.timelineFilter = b.dataset.tl;
       renderTimeline();
+      refreshMotion();
     });
 
     const m = modal();
@@ -436,6 +665,9 @@
     }
     render();
     bindEvents();
+    initGraph();
+    initPointerEffects();
+    initScrollUI();
     const sectionId = location.hash.slice(1);
     if (/^[a-z]+$/.test(sectionId)) document.getElementById(sectionId)?.scrollIntoView();
     openFromHash();
