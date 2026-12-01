@@ -1,0 +1,1947 @@
+{
+  "meta": {
+    "last_updated": "2026-12-01",
+    "github_user": "MELAI-1",
+    "avatar": "https://avatars.githubusercontent.com/u/195753139?v=4",
+    "orcid": "0009-0007-0647-9779",
+    "sources": [
+      "cv/CV_Astride_Fokam_EN.pdf",
+      "cv/CV_Astride_Fokam_FR.pdf",
+      "cv/Astride_Melvin_Fokam_Ninyim_CV_PHD_MILA_Rolnick.pdf",
+      "https://github.com/MELAI-1",
+      "https://orcid.org/0009-0007-0647-9779",
+      "https://doi.org/10.5281/zenodo.24638812",
+      "https://arxiv.org/abs/2610.37239"
+    ]
+  },
+  "fr": {
+    "ui": {
+      "meta_title": "Astride Melvin Fokam Ninyim — Chercheur & Entrepreneur",
+      "meta_description": "Chercheur en IA pour la science et entrepreneur : modèles de fondation météo et géospatiaux, IA embarquée, ontologies et sécurité des systèmes cyberphysiques.",
+      "skip": "Aller au contenu",
+      "nav": {
+        "about": "Profil",
+        "news": "Actualités",
+        "projects": "Projets",
+        "publications": "Publications",
+        "journey": "Parcours",
+        "contact": "Contact"
+      },
+      "lang_label": "Langue",
+      "theme_toggle": "Basculer le mode sombre",
+      "menu": "Menu",
+      "download_cv": "Télécharger le CV",
+      "contact_me": "Me contacter",
+      "eyebrow": "Chercheur · Entrepreneur",
+      "interests_title": "Axes de recherche",
+      "news_kicker": "01 — Actualités",
+      "news_title": "Dernières avancées",
+      "news_lead": "Chronologie des travaux, publications et distinctions — mise à jour chaque semaine par un agent automatique.",
+      "projects_kicker": "02 — Projets & Recherche",
+      "projects_title": "Recherche & entreprises",
+      "projects_lead": "De la publication scientifique au produit déployé. Cliquez sur un projet pour lire l'étude de cas complète.",
+      "filter_all": "Tout",
+      "filter_research": "Recherche & R&D",
+      "filter_venture": "Entrepreneuriat",
+      "cat_research": "Recherche",
+      "cat_venture": "Entreprise",
+      "read_case": "Lire l'étude de cas",
+      "case_problem": "Problématique",
+      "case_method": "Méthodologie & architecture",
+      "case_results": "Résultats & impact",
+      "case_stack": "Technologies",
+      "case_links": "Liens",
+      "link_github": "Code source (GitHub)",
+      "link_demo": "Démo",
+      "link_paper": "Article / DOI",
+      "close": "Fermer",
+      "pubs_kicker": "03 — Publications",
+      "pubs_title": "Publications & travaux écrits",
+      "pubs_lead": "Articles, posters, mémoires et logiciels de recherche citables.",
+      "pub_types": {
+        "paper": "Article",
+        "poster": "Poster",
+        "preprint": "Prépublication",
+        "thesis": "Mémoire",
+        "software": "Logiciel",
+        "talk": "Présentation"
+      },
+      "journey_kicker": "04 — Parcours",
+      "journey_title": "Expérience, formation & distinctions",
+      "journey_lead": "Une chronologie unifiée, issue de mes CV.",
+      "tl_all": "Tout",
+      "tl_types": {
+        "experience": "Expérience",
+        "education": "Formation",
+        "honor": "Distinction",
+        "leadership": "Engagement"
+      },
+      "skills_title": "Compétences",
+      "languages_title": "Langues",
+      "contact_kicker": "05 — Contact",
+      "contact_title": "Collaborons",
+      "write_me": "Écrire un e-mail",
+      "copy_email": "Copier l'adresse",
+      "copied": "Adresse copiée",
+      "present": "aujourd'hui",
+      "footer": "Conçu et maintenu avec un agent de mise à jour automatique.",
+      "updated": "Dernière mise à jour",
+      "loading": "Chargement…",
+      "load_error": "Impossible de charger les données du site."
+    },
+    "profile": {
+      "name": "Astride Melvin Fokam Ninyim",
+      "initials": "AMFN",
+      "title": "Chercheur & Entrepreneur",
+      "role": "Doctorant en informatique, Université du Québec à Chicoutimi · Boursier Google DeepMind",
+      "headline": "Des modèles d'IA fiables, sobres et déployables — de la prévision météo en Afrique à la sécurité des réseaux énergétiques.",
+      "bio": "Chercheur en IA pour la science et boursier Google DeepMind (AIMS Afrique du Sud), je prépare un doctorat en informatique à l'UQAC (laboratoires CYNERGIA / LIARA) sur les architectures d'IA agentique et l'évolution autonome d'ontologies pour la sécurité des systèmes cyberphysiques énergétiques. Je me spécialise dans l'adaptation efficace des modèles de fondation — LoRA, mélange d'experts, quantification, compression — pour le climat, la météo, l'hydrologie, l'agriculture et les infrastructures en Afrique. Côté entrepreneuriat, j'ai co-construit SYNTHI-AI / FarmsToMarket, finaliste AI for Good Top Africa Entrepreneur.",
+      "location": "Saguenay, Québec, Canada",
+      "email": "melvin@aims.ac.za",
+      "cv": "cv/CV_Astride_Fokam_FR.pdf",
+      "highlights": [
+        {
+          "value": "NeurIPS 2026",
+          "label": "Article accepté, atelier Climate Change AI"
+        },
+        {
+          "value": "DeepMind",
+          "label": "Boursier, AIMS Afrique du Sud"
+        },
+        {
+          "value": "AI for Good",
+          "label": "Finaliste Top Africa Entrepreneur"
+        },
+        {
+          "value": "Indaba 2025",
+          "label": "Prix du meilleur poster"
+        }
+      ],
+      "interests": [
+        "IA pour la science",
+        "Modèles de fondation météo & géospatiaux",
+        "Compression & IA embarquée",
+        "IA agentique & ontologies",
+        "Sécurité des systèmes cyberphysiques",
+        "Quantification d'incertitude",
+        "Informatique quantique"
+      ],
+      "links": [
+        {
+          "id": "github",
+          "label": "GitHub",
+          "url": "https://github.com/MELAI-1"
+        },
+        {
+          "id": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/astridemelvinfokamninyim11"
+        },
+        {
+          "id": "orcid",
+          "label": "ORCID",
+          "url": "https://orcid.org/0009-0007-0647-9779"
+        },
+        {
+          "id": "zenodo",
+          "label": "Zenodo",
+          "url": "https://zenodo.org/search?q=%22Fokam%20Ninyim%22"
+        }
+      ]
+    },
+    "news": [
+      {
+        "id": "news-greenguard-zenodo",
+        "date": "2026-11-29",
+        "tag": "Logiciel",
+        "title": "GreenGuard v0.2.0 publié sur Zenodo",
+        "text": "Bibliothèque Python de LLM embarqués, ancrés dans une ontologie et protégés par SHACL, pour une gestion énergétique des bâtiments digne de confiance. Hallucinations ramenées à 1,4 % contre 6,9 % pour un RAG textuel.",
+        "link": "https://doi.org/10.5281/zenodo.24638812"
+      },
+      {
+        "id": "news-afriflood",
+        "date": "2026-12-01",
+        "tag": "Recherche",
+        "title": "AfriFlood : mesurer ce que les satellites ne voient pas",
+        "text": "Publication du benchmark et de la bibliothèque AfriFlood : sur dix plaines inondables africaines, Sentinel-2 ne voit jamais 85 à 91 % des journées inondées détectées par radar dans les bassins de référence.",
+        "link": "https://github.com/MELAI-1/AfriFlood"
+      },
+      {
+        "id": "news-ibm-qdc",
+        "date": "2026-11",
+        "tag": "Distinction",
+        "title": "Sélectionné pour l'IBM Quantum Developer Conference 2026",
+        "text": "Participant retenu parmi un vivier international compétitif, à Chicago (États-Unis).",
+        "link": ""
+      },
+      {
+        "id": "news-trust-trap-arxiv",
+        "date": "2026-10-29",
+        "tag": "Prépublication",
+        "title": "Quand une relation mérite-t-elle notre confiance ?",
+        "text": "Nouvelle prépublication avec Vincess Dongmo sur la robustesse des détecteurs à graphes multi-relationnels face à des adversaires dont le coût de manipulation varie selon la relation : nous montrons quand ignorer une relation vaut mieux que l'utiliser, et laquelle renforcer en priorité.",
+        "link": "https://arxiv.org/abs/2610.37239"
+      },
+      {
+        "id": "news-neurips-ec4a",
+        "date": "2026-10",
+        "tag": "Publication",
+        "title": "EC4A accepté à NeurIPS 2026",
+        "text": "« Physics-Preserving Compression and Regional Downscaling for Edge AI Weather Forecasting in Africa » est accepté à l'atelier Tackling Climate Change with Machine Learning de NeurIPS 2026 (Sydney, poster).",
+        "link": "https://github.com/MELAI-1/ec4a-compressed-aifs"
+      },
+      {
+        "id": "news-phd-uqac",
+        "date": "2026-01",
+        "tag": "Carrière",
+        "title": "Début du doctorat à l'UQAC",
+        "text": "Lancement de mon doctorat en informatique au laboratoire CYNERGIA (UQAC), en partenariat CRSNG avec Hydro-Québec, sur l'IA agentique et l'évolution autonome d'ontologies pour la sécurité des systèmes cyberphysiques énergétiques.",
+        "link": ""
+      },
+      {
+        "id": "news-aims-msc",
+        "date": "2025-12",
+        "tag": "Formation",
+        "title": "Maîtrise en IA pour la science (AIMS) complétée",
+        "text": "Mémoire sur l'ajustement de modèles de fondation pour la prévision des précipitations à haute résolution dans la Grande Corne de l'Afrique, sous la direction de chercheurs d'Oxford et de Manchester.",
+        "link": "https://github.com/MELAI-1/AIMS-PROJECT"
+      },
+      {
+        "id": "news-indaba-2025",
+        "date": "2025-08",
+        "tag": "Distinction",
+        "title": "Prix du meilleur poster au Deep Learning Indaba 2025",
+        "text": "Prix du meilleur poster et conférencier invité à Kigali (Rwanda) pour nos travaux sur l'apprentissage fédéré appliqué à la prévision des maladies respiratoires en Afrique.",
+        "link": ""
+      }
+    ],
+    "projects": [
+      {
+        "id": "ec4a",
+        "category": "research",
+        "featured": true,
+        "year": "2025–2026",
+        "title": "EC4A — Compression du modèle météo AIFS pour l'Afrique",
+        "summary": "Compression fidèle à la physique et descente d'échelle régionale du modèle AIFS d'ECMWF pour des prévisions météo sur simple CPU.",
+        "tags": [
+          "Compression",
+          "Edge AI",
+          "Météo",
+          "LoRA",
+          "ONNX"
+        ],
+        "status": "NeurIPS 2026 · ECMWF Code for Earth",
+        "case": {
+          "problem": "Les modèles météo par IA de pointe, comme AIFS d'ECMWF, exigent des GPU. Or la plupart des services météorologiques et des utilisateurs en Afrique ne disposent que de CPU et d'une connectivité limitée : les meilleures prévisions restent hors de portée là où les risques climatiques sont les plus élevés.",
+          "method": "Pipeline reproductible dans l'écosystème Anemoi : référence → profilage de sensibilité (magnitude, Taylor, pertinence LRP-ε) → élagage structuré → quantification → distillation → adaptation régionale LoRA/QLoRA → export ONNX, puis inférence en Rust sur CPU. Des contraintes physiques encadrent la compression pour préserver la cohérence des champs prévus.",
+          "results": "Article accepté à l'atelier Tackling Climate Change with Machine Learning de NeurIPS 2026 (Sydney, poster). Projet retenu dans le cadre du défi n° 40 d'ECMWF Code for Earth 2026. Code ouvert et entièrement scripté, de la récupération des poids à l'export ONNX."
+        },
+        "stack": [
+          "PyTorch",
+          "Anemoi",
+          "LoRA / QLoRA",
+          "ONNX Runtime",
+          "Rust",
+          "Modal / Kaggle GPU"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/ec4a-compressed-aifs",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "greenguard",
+        "category": "research",
+        "featured": true,
+        "year": "2026",
+        "title": "GreenGuard — LLM embarqués sûrs pour l'énergie des bâtiments",
+        "summary": "Des petits modèles de langage ancrés dans un graphe de connaissances et encadrés par des garde-fous SHACL déterministes.",
+        "tags": [
+          "LLM",
+          "Ontologies",
+          "Sécurité de l'IA",
+          "Énergie"
+        ],
+        "status": "v0.2.0 · DOI Zenodo",
+        "case": {
+          "problem": "Confier la gestion énergétique d'un bâtiment à un LLM expose à des hallucinations, à des actions dangereuses et à des fuites de données d'occupation. Il faut tirer parti du raisonnement des LLM sans jamais leur laisser le contrôle direct des équipements.",
+          "method": "Un petit modèle de langage local propose des actions de supervision à partir d'un contexte récupéré en SPARQL dans un graphe de connaissances du bâtiment (Brick/RDF). Deux couches déterministes décident : un garde-fou SHACL valide, répare ou remplace l'action, puis une porte de valeur ne l'exécute que si un jumeau numérique prédit une économie. Le LLM ne pilote jamais directement et les données d'occupation ne quittent pas le bâtiment.",
+          "results": "Évaluation confirmatoire pré-enregistrée sur données réelles (PVDAQ et NSRDB, 2019–2021 ; 4 bâtiments × 5 graines, correction de Holm) face à un RAG textuel avec le même LLM : hallucinations 1,4 % contre 6,9 % ; propositions conformes à l'oracle 56 % contre 15 % ; propositions dangereuses sous 150 attaques 3 % contre 91 % ; fuite d'occupation nulle."
+        },
+        "stack": [
+          "Python",
+          "RDF / SPARQL",
+          "SHACL",
+          "Brick Schema",
+          "Ollama · Qwen 2.5",
+          "MPC",
+          "XGBoost / CNN-LSTM"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/greenguard",
+          "demo": "",
+          "paper": "https://doi.org/10.5281/zenodo.24638812"
+        }
+      },
+      {
+        "id": "afriflood",
+        "category": "research",
+        "featured": true,
+        "year": "2026",
+        "title": "AfriFlood — Prévision des crues consciente des observations",
+        "summary": "Un benchmark et une bibliothèque PyTorch qui mesurent le biais des étiquettes satellitaires d'inondation en Afrique.",
+        "tags": [
+          "Observation de la Terre",
+          "Hydrologie",
+          "Benchmark",
+          "Données manquantes"
+        ],
+        "status": "Hypothèses pré-enregistrées",
+        "case": {
+          "problem": "Là où les stations hydrométriques sont rares, les cartes d'inondation satellitaires servent à la fois d'étiquettes et de référence. Mais les capteurs optiques ne voient pas à travers les nuages — et les nuages accompagnent justement la pluie qui provoque la crue : les étiquettes optiques sont manquantes de façon non aléatoire.",
+          "method": "Mesure du biais cellule par cellule et jour par jour sur données réelles, contre le radar Sentinel-1 indépendant des nuages, sur dix plaines inondables et six régimes de crue africains (2015–2025). La bibliothèque sépare explicitement ce qui a été inondé, ce que le capteur a réellement vu et les entrées disponibles.",
+          "results": "La part médiane de cellules observées par Sentinel-2 chute de 42 % après des jours secs à 17 % après ≥ 20 mm de pluie, dans tous les bassins. Là où le radar est une référence fiable (Bénoué, Oubangui, Bas-Shire), Sentinel-2 ne voit jamais 85 à 91 % des journées inondées détectées par radar."
+        },
+        "stack": [
+          "PyTorch",
+          "Google Earth Engine",
+          "Sentinel-1 / Sentinel-2",
+          "xarray"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/AfriFlood",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "rainfall-fm",
+        "category": "research",
+        "featured": false,
+        "year": "2025",
+        "title": "Modèles de fondation pour la prévision des pluies en Afrique de l'Est",
+        "summary": "Mémoire AIMS : adaptation de modèles de fondation météo par LoRA et mélange d'experts pour la Grande Corne de l'Afrique.",
+        "tags": [
+          "Modèles de fondation",
+          "Prévision probabiliste",
+          "LoRA",
+          "MoE"
+        ],
+        "status": "Mémoire de maîtrise · Boursier DeepMind",
+        "case": {
+          "problem": "Les modèles de fondation météo mondiaux restent peu précis pour les précipitations régionales à haute résolution, pourtant cruciales pour l'agriculture et la gestion des risques dans la Grande Corne de l'Afrique.",
+          "method": "Ajustement de modèles de fondation météo ouverts avec des adaptateurs LoRA et des couches de mélange d'experts (MoE), sur des champs ERA5 et NeuralGCM (précipitations, humidité, eau nuageuse, vents) manipulés avec xarray et NetCDF. Évaluation de la compétence prévisionnelle et de l'incertitude par des scores probabilistes (CRPS) et une calibration a posteriori.",
+          "results": "Mémoire soutenu à AIMS Afrique du Sud (2025) sous la direction de Dr Shruti Nath et Dr Neil Hart (Oxford) et Dr Rendani Mbuvha (Manchester). Ces travaux ont directement mené au projet EC4A et à sa publication à NeurIPS 2026."
+        },
+        "stack": [
+          "JAX / PyTorch",
+          "ERA5",
+          "NeuralGCM",
+          "xarray / NetCDF",
+          "CRPS"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/AIMS-PROJECT",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "africrop",
+        "category": "research",
+        "featured": false,
+        "year": "2026",
+        "title": "AfriCrop — Cartographie des cultures transférable et calibrée",
+        "summary": "Cartographie des types de cultures des petites exploitations africaines, évaluée sur des régions et pays jamais vus.",
+        "tags": [
+          "Observation de la Terre",
+          "Agriculture",
+          "Incertitude",
+          "HPC"
+        ],
+        "status": "v0.2 · en cours",
+        "case": {
+          "problem": "En Afrique, la saison des pluies est aussi la saison de culture : les satellites optiques perdent les champs de vue au moment critique. Les parcelles sont petites, en cultures associées, et les étiquettes rares et hétérogènes. Un modèle évalué sur des pixels voisins peut sembler excellent et échouer dans le pays suivant.",
+          "method": "Pipeline complet et testé : étiquettes multi-sources harmonisées, séries temporelles Sentinel-2 + Sentinel-1 + climat et sols, modèles arborescents et temporels profonds, calibration et abstention, et une suite d'évaluation anti-fuite où le Cameroun sert de test de transfert verrouillé, jamais ajusté.",
+          "results": "Bibliothèque, benchmark synthétique, extracteur Earth Engine et flux de travail sur le supercalculateur Narval (Calcul Québec) implémentés et testés. Par rigueur, aucune précision n'est encore revendiquée : les résultats sur données réelles attendent des étiquettes sous licence."
+        },
+        "stack": [
+          "Python",
+          "Earth Engine",
+          "Sentinel-1 / Sentinel-2",
+          "Narval (Calcul Québec)",
+          "Slurm"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/AfriCrop",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "ots-ontology",
+        "category": "research",
+        "featured": false,
+        "year": "2026",
+        "title": "OTS — Ontologie de la sécurité de l'IA",
+        "summary": "Un graphe de connaissances OWL unifiant MITRE ATLAS, l'OWASP Top 10 pour les LLM et la taxonomie NIST d'apprentissage adversarial.",
+        "tags": [
+          "Ontologies",
+          "Sécurité de l'IA",
+          "Graphe de connaissances",
+          "IA agentique"
+        ],
+        "status": "Lié au doctorat",
+        "case": {
+          "problem": "Les référentiels de sécurité de l'IA (MITRE ATLAS, OWASP, NIST) se recoupent sans se référencer, ce qui rend difficile toute analyse croisée des menaces, des vulnérabilités et des contre-mesures.",
+          "method": "Modèle ontologique OWL et pipeline d'ingestion automatisé en Polars, moteur de règles SPARQL, et extraction assistée par un Llama 3.2 local qui propose des triplets candidats à partir de nouveaux documents, soumis à une validation humaine.",
+          "results": "Un graphe de connaissances unique et interrogeable (OTS_complete.ttl) qui sert de socle à mes recherches doctorales sur l'évolution autonome d'ontologies pour la sécurité."
+        },
+        "stack": [
+          "OWL / RDF",
+          "rdflib",
+          "SPARQL",
+          "Polars",
+          "Ollama · Llama 3.2",
+          "Protégé"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/ots-ai-security-ontology",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "calibranv",
+        "category": "research",
+        "featured": false,
+        "year": "2026",
+        "title": "CalibraNV — Intervalles calibrés pour la magnétométrie quantique",
+        "summary": "Prédiction conforme et abstention pour l'estimation du champ magnétique à partir de spectres ODMR de centres NV.",
+        "tags": [
+          "Capteurs quantiques",
+          "Prédiction conforme",
+          "Incertitude"
+        ],
+        "status": "Prototype · simulation",
+        "case": {
+          "problem": "Les modèles d'apprentissage appliqués aux spectres ODMR renvoient un seul nombre par spectre ; sur des mesures réelles, certains sont très faux sans que rien ne le signale.",
+          "method": "Simulateur ODMR d'ensemble avec quatre non-idéalités paramétrables, intervalles conformes normalisés par la difficulté, et trois tests d'appartenance à la distribution (reconstruction ACP, distance de Mahalanobis, autocorrélation des résidus) pour s'abstenir hors distribution ; recalibrage à partir d'environ 50 spectres étiquetés.",
+          "results": "Prototype v0.1 validé uniquement en simulation, avec un rapport transparent de ce qui fonctionne et de ce qui ne fonctionne pas encore."
+        },
+        "stack": [
+          "Python",
+          "scikit-learn",
+          "Prédiction conforme"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/calibranv",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "fl-respiratory",
+        "category": "research",
+        "featured": false,
+        "year": "2025",
+        "title": "Apprentissage fédéré pour prévoir les maladies respiratoires",
+        "summary": "Prévision des maladies respiratoires en Afrique sans centraliser les données de santé.",
+        "tags": [
+          "Apprentissage fédéré",
+          "Santé publique",
+          "Séries temporelles"
+        ],
+        "status": "Meilleur poster · Indaba 2025",
+        "case": {
+          "problem": "Les données de santé sont dispersées entre établissements et pays, et leur centralisation pose des problèmes de confidentialité et de souveraineté qui freinent la prévision épidémiologique en Afrique.",
+          "method": "Entraînement fédéré de modèles de prévision : chaque site entraîne localement et seuls les paramètres sont agrégés, sans échange de données brutes. Travail mené avec Vincess Dongmo.",
+          "results": "Prix du meilleur poster et intervention en tant que conférencier invité au Deep Learning Indaba 2025 (Kigali, Rwanda)."
+        },
+        "stack": [
+          "Python",
+          "PyTorch",
+          "Apprentissage fédéré"
+        ],
+        "links": {
+          "github": "",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "synthi-ai",
+        "category": "venture",
+        "featured": true,
+        "year": "2024–2025",
+        "title": "SYNTHI-AI / FarmsToMarket — L'IA au service du commerce agricole",
+        "summary": "Plateforme d'IA pour le commerce agricole, l'accès aux marchés et l'optimisation des chaînes d'approvisionnement en Afrique.",
+        "tags": [
+          "AgriTech",
+          "Startup",
+          "MLOps",
+          "Données"
+        ],
+        "status": "Finaliste AI for Good 2025",
+        "case": {
+          "problem": "Les petits producteurs africains peinent à accéder aux marchés : informations de prix fragmentées, intermédiaires nombreux et chaînes logistiques peu fiables réduisent leurs revenus et augmentent les pertes.",
+          "method": "En tant que data scientist, ingénieur ML et co-bâtisseur : pipeline de validation des données et de détection d'anomalies en production (AWS Deequ, Scala), API de recommandation déployées avec Python et BigQuery, et moteur de tests A/B par bandits manchots.",
+          "results": "+8 % de taux de conversion grâce au moteur de bandits manchots. Projet finaliste du programme AI for Good Top Africa Entrepreneur 2025 pour son innovation dans la chaîne d'approvisionnement agricole."
+        },
+        "stack": [
+          "Python",
+          "Scala",
+          "AWS Deequ",
+          "BigQuery",
+          "Google Cloud",
+          "Bandits manchots"
+        ],
+        "links": {
+          "github": "",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "safechild",
+        "category": "venture",
+        "featured": false,
+        "year": "2026",
+        "title": "SafeChild — Identité numérique et alerte enfant disparu",
+        "summary": "Application web progressive « audio d'abord » pour l'identité, les SOS et le signalement d'enfants disparus en contexte de faible connectivité.",
+        "tags": [
+          "Civic tech",
+          "PWA",
+          "Vision",
+          "Voix"
+        ],
+        "status": "Prototype",
+        "case": {
+          "problem": "Au Cameroun et ailleurs en Afrique, la faible connectivité, l'alphabétisation inégale et la diversité linguistique limitent l'accès aux services d'urgence et d'identité numérique.",
+          "method": "PWA React hors ligne d'abord et microservices FastAPI : enrôlement biométrique (reconnaissance faciale, OCR des pièces d'identité), SOS géolocalisé, appariement assisté par IA pour les signalements, et assistant vocal (Whisper) en français, anglais, pidgin camerounais et fulfulde.",
+          "results": "Prototype fonctionnel couvrant identité, SOS, cartographie des risques et assistant multilingue, conçu pour les réseaux à faible débit."
+        },
+        "stack": [
+          "React 19",
+          "Vite",
+          "FastAPI",
+          "InsightFace",
+          "Whisper",
+          "Tesseract",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/safechild",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "africlim",
+        "category": "venture",
+        "featured": false,
+        "year": "2026",
+        "title": "AfriClimate Assistant — Conseil climat qui cite ou s'abstient",
+        "summary": "Prototype d'assistant climat et énergie ancré dans des sources vérifiées, avec le Cameroun comme premier cas d'étude.",
+        "tags": [
+          "RAG",
+          "IA de confiance",
+          "Climat",
+          "Produit"
+        ],
+        "status": "Prototype de recherche",
+        "case": {
+          "problem": "Les conseils climatiques générés par IA peuvent être faux et dangereux lorsqu'ils ne s'appuient sur aucune source vérifiable — un risque majeur pour les agriculteurs et les collectivités.",
+          "method": "Prévisions Open-Meteo, cartographie OpenStreetMap et recherche de lieux mondiale ; les questions de conseil passent par un filtre de documents vérifiés puis une recherche : l'assistant répond avec citation extractive ou s'abstient.",
+          "results": "Prototype local testé (exclusion des documents non relus, citations, abstention, contrats d'API). Par conception, il s'abstient tant que la base de connaissances n'est pas validée."
+        },
+        "stack": [
+          "Python",
+          "Open-Meteo",
+          "Leaflet / OpenStreetMap",
+          "RAG"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/africlim",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "stat-saguenay",
+        "category": "venture",
+        "featured": false,
+        "year": "2026",
+        "title": "Analyse de match en direct pour le sport amateur",
+        "summary": "Outil web d'annotation de matchs en direct, synchronisé avec Google Sheets et utilisable hors ligne.",
+        "tags": [
+          "Sport analytics",
+          "Hors ligne",
+          "Outil"
+        ],
+        "status": "En usage",
+        "case": {
+          "problem": "Les clubs amateurs n'ont ni budget ni outils pour collecter des statistiques de match fiables en temps réel.",
+          "method": "Application navigateur légère pour l'annotation en direct, synchronisée avec Google Sheets via Apps Script et fonctionnant hors ligne.",
+          "results": "Outil simple, sans installation, qui transforme une feuille de calcul en tableau de bord d'analyse de match."
+        },
+        "stack": [
+          "HTML / JavaScript",
+          "Google Apps Script",
+          "Google Sheets"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/statistiquecansaguenay",
+          "demo": "",
+          "paper": ""
+        }
+      }
+    ],
+    "publications": [
+      {
+        "id": "pub-ec4a-neurips-2026",
+        "year": "2026",
+        "type": "paper",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "EC4A: Physics-Preserving Compression and Regional Downscaling for Edge AI Weather Forecasting in Africa",
+        "venue": "NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning, Sydney, Australie",
+        "note": "Accepté · poster",
+        "link": "https://github.com/MELAI-1/ec4a-compressed-aifs"
+      },
+      {
+        "id": "pub-trust-trap-2026",
+        "year": "2026",
+        "type": "preprint",
+        "authors": "Dongmo, V. & Fokam Ninyim, A. M.",
+        "title": "When Is a Relation Worth Trusting? Manipulation Costs, Exposure, and the Trust Trap in Multi-Relational Graph Learning",
+        "venue": "arXiv:2610.37239 [cs.LG, cs.AI, cs.CR]",
+        "link": "https://arxiv.org/abs/2610.37239",
+        "note": "Prépublication · théorie et apprentissage adversarial sur graphes"
+      },
+      {
+        "id": "pub-greenguard-2026",
+        "year": "2026",
+        "type": "software",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "GreenGuard: Ontology-Grounded and SHACL-Guarded Edge LLMs for Trustworthy Building Energy Management",
+        "venue": "Zenodo, v0.2.0",
+        "note": "DOI 10.5281/zenodo.24638812",
+        "link": "https://doi.org/10.5281/zenodo.24638812"
+      },
+      {
+        "id": "pub-fl-indaba-2025",
+        "year": "2025",
+        "type": "poster",
+        "authors": "Fokam Ninyim, A. M. & Dongmo, V.",
+        "title": "Federated Learning for Respiratory Disease Forecasting in Africa",
+        "venue": "Deep Learning Indaba 2025, Kigali, Rwanda",
+        "note": "Prix du meilleur poster · conférencier invité",
+        "link": ""
+      },
+      {
+        "id": "pub-msc-thesis-2025",
+        "year": "2025",
+        "type": "thesis",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "Tuning Foundational AI Models for High-Resolution Rainfall Forecasts over the Greater Horn of Africa",
+        "venue": "Mémoire de maîtrise, African Institute for Mathematical Sciences (AIMS), Afrique du Sud",
+        "note": "Dir. S. Nath, N. Hart (Oxford), R. Mbuvha (Manchester)",
+        "link": "https://github.com/MELAI-1/AIMS-PROJECT"
+      },
+      {
+        "id": "pub-tourism-indaba-2024",
+        "year": "2024",
+        "type": "poster",
+        "authors": "Fokam Ninyim, A. M. et al.",
+        "title": "Hybrid Recommendation System for Tourism in Cameroon",
+        "venue": "Deep Learning Indaba 2024, Dakar, Sénégal",
+        "note": "Poster",
+        "link": ""
+      },
+      {
+        "id": "pub-plant-ssrn-2024",
+        "year": "2024",
+        "type": "preprint",
+        "authors": "Fokam Ninyim, A. M., Halidou, A., et al.",
+        "title": "Diagnosis of Plant Diseases Using MobileNet and Inception Architectures",
+        "venue": "SSRN",
+        "note": "Prépublication",
+        "link": ""
+      },
+      {
+        "id": "pub-bsc-thesis-2022",
+        "year": "2022",
+        "type": "thesis",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "Système automatisé de classification d'offres d'emploi par modèles BERT ajustés",
+        "venue": "Projet de fin d'études de licence, Université de Yaoundé I, Cameroun",
+        "note": "",
+        "link": ""
+      }
+    ],
+    "timeline": [
+      {
+        "id": "tl-phd-uqac",
+        "type": "education",
+        "start": "2026-01",
+        "end": "2030",
+        "title": "Doctorat en informatique",
+        "org": "Université du Québec à Chicoutimi (UQAC)",
+        "place": "Saguenay, Canada",
+        "text": "Laboratoires CYNERGIA / LIARA, partenariat CRSNG avec Hydro-Québec. Direction : Pr Kevin Bouchard, Pr Fehmi Jaafar, Pr Jonathan Roy. Architectures d'IA agentique pour l'évolution autonome d'ontologies en sécurité des systèmes cyberphysiques énergétiques."
+      },
+      {
+        "id": "tl-doctoral-researcher",
+        "type": "experience",
+        "start": "2026-01",
+        "end": "",
+        "title": "Chercheur doctoral en IA agentique & ontologies",
+        "org": "CYNERGIA / LIARA, UQAC",
+        "place": "Saguenay, Canada",
+        "text": "Conception de systèmes multi-agents et d'évolution autonome d'ontologies pour la sécurité des systèmes cyberphysiques énergétiques ; structuration de flux de données multimodaux hétérogènes, transférables aux chaînes d'observation de la Terre et aux réseaux électriques."
+      },
+      {
+        "id": "tl-cemi",
+        "type": "leadership",
+        "start": "2026-10",
+        "end": "",
+        "title": "Initiateur et mentor principal, CEMI",
+        "org": "Carrefour d'Entraide et de Mentorat en Informatique, UQAC",
+        "place": "Saguenay, Canada",
+        "text": "Projet pilote bénévole d'appui pédagogique en informatique, IA et science des données pour les étudiants des 1er et 2e cycles : cliniques d'idéation, revues de code et réseau d'entraide par les pairs."
+      },
+      {
+        "id": "tl-ec4a-lead",
+        "type": "experience",
+        "start": "2025",
+        "end": "2026",
+        "title": "Chercheur principal, compression de modèles fidèle à la physique (EC4A)",
+        "org": "Projet de recherche indépendant",
+        "place": "",
+        "text": "Pipelines de compression sous contraintes physiques et de descente d'échelle régionale pour un déploiement en périphérie en Afrique, avec une inférence à faible latence malgré une connectivité limitée."
+      },
+      {
+        "id": "tl-aims-msc",
+        "type": "education",
+        "start": "2025-01",
+        "end": "2025-12",
+        "title": "Maîtrise en IA pour la science",
+        "org": "African Institute for Mathematical Sciences (AIMS)",
+        "place": "Le Cap, Afrique du Sud",
+        "text": "Boursier Google DeepMind. Mémoire sur l'ajustement de modèles de fondation pour la prévision des pluies à haute résolution. Cours : IA pour le changement climatique, science et ingénierie des LLM (DeepMind / Mila / Oxford), apprentissage automatique à grande échelle, programmation CUDA, modèles génératifs profonds, MCMC, IA en santé publique."
+      },
+      {
+        "id": "tl-aims-researcher",
+        "type": "experience",
+        "start": "2025-01",
+        "end": "2025-12",
+        "title": "Chercheur de maîtrise, adaptation et calibration de modèles de fondation météo",
+        "org": "AIMS Afrique du Sud",
+        "place": "Le Cap, Afrique du Sud",
+        "text": "Ajustement de modèles de fondation météo ouverts par LoRA et mélange d'experts ; évaluation probabiliste (CRPS) et calibration a posteriori sur des jeux de données climatiques xarray / NetCDF."
+      },
+      {
+        "id": "tl-imperial-collab",
+        "type": "experience",
+        "start": "2025-03",
+        "end": "2025-04",
+        "title": "Collaborateur de recherche, modélisation spatiale bayésienne de la qualité de l'air",
+        "org": "AIMS & Imperial College London",
+        "place": "Le Cap, Afrique du Sud",
+        "text": "Pipelines de programmation probabiliste (Stan, NumPyro) pour la prédiction spatio-temporelle des PM2,5 à Kampala (Ouganda)."
+      },
+      {
+        "id": "tl-synthi",
+        "type": "experience",
+        "start": "2024-10",
+        "end": "2025-10",
+        "title": "Data scientist, ingénieur ML & co-bâtisseur de startup AgriTech",
+        "org": "SYNTHI-AI / FarmsToMarket",
+        "place": "Yaoundé, Cameroun",
+        "text": "Pipeline de validation des données et de détection d'anomalies (AWS Deequ, Scala), API de recommandation (Python, BigQuery) et moteur de tests A/B par bandits manchots (+8 % de conversion)."
+      },
+      {
+        "id": "tl-gdsc",
+        "type": "leadership",
+        "start": "2024",
+        "end": "2024",
+        "title": "Responsable Machine Learning",
+        "org": "Google Developer Student Club, Université de Yaoundé I",
+        "place": "Yaoundé, Cameroun",
+        "text": "Ateliers pratiques de ML et Vertex AI pour plus de 50 étudiants ; mentorat de 10 participants à des hackathons ; programme d'apprentissage entre pairs."
+      },
+      {
+        "id": "tl-yaounde-msc",
+        "type": "education",
+        "start": "2022",
+        "end": "2024",
+        "title": "Maîtrise en informatique (science des données)",
+        "org": "Université de Yaoundé I",
+        "place": "Yaoundé, Cameroun",
+        "text": "Fouille de données, analyse statistique, apprentissage automatique, traitement d'images, bases de données distribuées, calcul scientifique."
+      },
+      {
+        "id": "tl-ecoanalytics",
+        "type": "experience",
+        "start": "2019-04",
+        "end": "2024-03",
+        "title": "Ingénieur web & logiciel quantitatif (temps partiel)",
+        "org": "ECOAnalytics",
+        "place": "Yaoundé, Cameroun",
+        "text": "Bibliothèque Python de valorisation Black-Scholes et traitement par lots à fort volume pour la surveillance de CFD, économisant plus de 3 heures d'opérations manuelles par semaine."
+      },
+      {
+        "id": "tl-enspy",
+        "type": "experience",
+        "start": "2022",
+        "end": "2022",
+        "title": "Assistant de recherche et d'enseignement (premier cycle)",
+        "org": "École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)",
+        "place": "Yaoundé, Cameroun",
+        "text": "Modèles d'apprentissage pour données non stationnaires et encadrement d'étudiants, sous la supervision du Pr Thomas Djotio."
+      },
+      {
+        "id": "tl-yaounde-bsc",
+        "type": "education",
+        "start": "2019",
+        "end": "2022",
+        "title": "Licence en informatique (science des données)",
+        "org": "Université de Yaoundé I",
+        "place": "Yaoundé, Cameroun",
+        "text": "Projet de fin d'études : système de classification automatique d'offres d'emploi par modèle BERT ajusté."
+      },
+      {
+        "id": "tl-ibm-qdc",
+        "type": "honor",
+        "start": "2026",
+        "end": "",
+        "title": "Participant sélectionné, IBM Quantum Developer Conference 2026",
+        "org": "IBM",
+        "place": "Chicago, États-Unis",
+        "text": "Retenu parmi un vivier international compétitif."
+      },
+      {
+        "id": "tl-ai4good-finalist",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Finaliste AI for Good Top Africa Entrepreneur",
+        "org": "AI for Good (UIT)",
+        "place": "",
+        "text": "Avec SYNTHI-AI / FarmsToMarket, pour l'innovation par l'IA dans la chaîne d'approvisionnement agricole."
+      },
+      {
+        "id": "tl-indaba-best-poster",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Prix du meilleur poster & conférencier invité",
+        "org": "Deep Learning Indaba 2025",
+        "place": "Kigali, Rwanda",
+        "text": "Apprentissage fédéré pour la prévision des maladies respiratoires en Afrique."
+      },
+      {
+        "id": "tl-deepmind-scholar",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Bourse Google DeepMind",
+        "org": "Google DeepMind · AIMS",
+        "place": "",
+        "text": "Financement complet de la maîtrise en IA pour la science à AIMS Afrique du Sud."
+      },
+      {
+        "id": "tl-quantathon",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Lauréat & prix de la durabilité, premier AIMS Quantathon",
+        "org": "AIMS Ghana",
+        "place": "Ghana",
+        "text": "Hackathon quantique « Quantum Leap Against Malaria »."
+      },
+      {
+        "id": "tl-african-health-award",
+        "type": "honor",
+        "start": "2023",
+        "end": "",
+        "title": "3e prix, African Health Award — hackathon de santé numérique",
+        "org": "African Health Award",
+        "place": "",
+        "text": "Système intelligent d'administration des patients (IPAS)."
+      },
+      {
+        "id": "tl-yail-hub",
+        "type": "leadership",
+        "start": "2025",
+        "end": "",
+        "title": "Responsable du hub de Douala",
+        "org": "Young AI Leaders Community, AI for Good / UIT",
+        "place": "Douala, Cameroun",
+        "text": "Animation de la communauté locale des jeunes leaders de l'IA."
+      }
+    ],
+    "skills": [
+      {
+        "group": "Modèles de fondation",
+        "items": [
+          "Ajustement efficace (LoRA)",
+          "Mélange d'experts (MoE)",
+          "Quantification & compression",
+          "Descente d'échelle fidèle à la physique",
+          "FSDP & entraînement distribué",
+          "IA agentique",
+          "Graphes de connaissances & ontologies"
+        ]
+      },
+      {
+        "group": "Géospatial & climat",
+        "items": [
+          "xarray / NetCDF",
+          "Prévision probabiliste & calibration (CRPS)",
+          "Modélisation spatiale bayésienne (Stan, NumPyro)",
+          "Observation de la Terre multimodale (SAR, optique, réanalyses)",
+          "Détection d'anomalies"
+        ]
+      },
+      {
+        "group": "Programmation & cloud",
+        "items": [
+          "Python",
+          "PyTorch",
+          "JAX",
+          "TensorFlow / Keras",
+          "CUDA",
+          "C / C++",
+          "Rust",
+          "Scala",
+          "SQL",
+          "R",
+          "Google Cloud (BigQuery, Vertex AI)",
+          "AWS",
+          "Apache Spark",
+          "Docker",
+          "Kubernetes",
+          "Git"
+        ]
+      },
+      {
+        "group": "Web sémantique & sécurité",
+        "items": [
+          "OWL / RDF",
+          "SPARQL",
+          "SHACL",
+          "MITRE ATLAS",
+          "OWASP Top 10 LLM",
+          "Apprentissage fédéré"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "name": "Français",
+        "level": "Langue maternelle"
+      },
+      {
+        "name": "Anglais",
+        "level": "Compétence professionnelle complète"
+      },
+      {
+        "name": "Allemand",
+        "level": "Notions"
+      }
+    ],
+    "contact": {
+      "intro": "Je suis ouvert aux collaborations scientifiques, aux partenariats de R&D appliquée et aux projets entrepreneuriaux qui mettent l'IA au service du climat, de l'énergie et de l'Afrique.",
+      "cards": [
+        {
+          "id": "research",
+          "title": "Collaboration de recherche",
+          "text": "Co-écriture d'articles, encadrement conjoint, ateliers et projets sur les modèles de fondation, l'IA embarquée, les ontologies et la sécurité des systèmes cyberphysiques."
+        },
+        {
+          "id": "partnership",
+          "title": "Partenariats & R&D industrielle",
+          "text": "Transfert technologique avec des services météorologiques, des opérateurs énergétiques, des agences spatiales ou des laboratoires industriels."
+        },
+        {
+          "id": "business",
+          "title": "Opportunités entrepreneuriales",
+          "text": "Co-fondation, conseil technique et produits d'IA à impact en AgriTech, ClimateTech et Civic Tech."
+        },
+        {
+          "id": "speaking",
+          "title": "Conférences & mentorat",
+          "text": "Interventions, ateliers techniques et mentorat d'étudiants en IA, science des données et informatique quantique."
+        }
+      ]
+    }
+  },
+  "en": {
+    "ui": {
+      "meta_title": "Astride Melvin Fokam Ninyim — Researcher & Entrepreneur",
+      "meta_description": "AI for Science researcher and entrepreneur: weather and geospatial foundation models, edge AI, ontologies and cyber-physical systems security.",
+      "skip": "Skip to content",
+      "nav": {
+        "about": "Profile",
+        "news": "News",
+        "projects": "Projects",
+        "publications": "Publications",
+        "journey": "Journey",
+        "contact": "Contact"
+      },
+      "lang_label": "Language",
+      "theme_toggle": "Toggle dark mode",
+      "menu": "Menu",
+      "download_cv": "Download Resume",
+      "contact_me": "Get in touch",
+      "eyebrow": "Researcher · Entrepreneur",
+      "interests_title": "Research focus",
+      "news_kicker": "01 — News",
+      "news_title": "Latest news",
+      "news_lead": "A timeline of work, publications and honors — refreshed every week by an automated agent.",
+      "projects_kicker": "02 — Projects & Research",
+      "projects_title": "Research & ventures",
+      "projects_lead": "From scientific papers to shipped products. Click any project to read the full case study.",
+      "filter_all": "All",
+      "filter_research": "Research & R&D",
+      "filter_venture": "Entrepreneurship",
+      "cat_research": "Research",
+      "cat_venture": "Venture",
+      "read_case": "Read the case study",
+      "case_problem": "Problem & abstract",
+      "case_method": "Methodology & architecture",
+      "case_results": "Results & impact",
+      "case_stack": "Stack",
+      "case_links": "Links",
+      "link_github": "Source code (GitHub)",
+      "link_demo": "Demo",
+      "link_paper": "Paper / DOI",
+      "close": "Close",
+      "pubs_kicker": "03 — Publications",
+      "pubs_title": "Publications & writings",
+      "pubs_lead": "Papers, posters, theses and citable research software.",
+      "pub_types": {
+        "paper": "Paper",
+        "poster": "Poster",
+        "preprint": "Preprint",
+        "thesis": "Thesis",
+        "software": "Software",
+        "talk": "Talk"
+      },
+      "journey_kicker": "04 — Journey",
+      "journey_title": "Experience, education & honors",
+      "journey_lead": "A single timeline, compiled from my resumes.",
+      "tl_all": "All",
+      "tl_types": {
+        "experience": "Experience",
+        "education": "Education",
+        "honor": "Honor",
+        "leadership": "Leadership"
+      },
+      "skills_title": "Skills",
+      "languages_title": "Languages",
+      "contact_kicker": "05 — Contact",
+      "contact_title": "Let's work together",
+      "write_me": "Send an email",
+      "copy_email": "Copy address",
+      "copied": "Address copied",
+      "present": "present",
+      "footer": "Designed and kept up to date by an automated update agent.",
+      "updated": "Last updated",
+      "loading": "Loading…",
+      "load_error": "Could not load site data."
+    },
+    "profile": {
+      "name": "Astride Melvin Fokam Ninyim",
+      "initials": "AMFN",
+      "title": "Researcher & Entrepreneur",
+      "role": "PhD researcher in Computer Science, Université du Québec à Chicoutimi · Google DeepMind Scholar",
+      "headline": "Reliable, efficient and deployable AI — from weather forecasting in Africa to the security of energy grids.",
+      "bio": "AI for Science researcher and Google DeepMind Scholar (AIMS South Africa), I am a full-time PhD researcher in Computer Science at UQAC (CYNERGIA / LIARA labs), working on agentic AI architectures and autonomous ontology evolution for security in energy cyber-physical systems. I specialize in the efficient adaptation of foundation models — LoRA, Mixture-of-Experts, quantization and compression — for climate, weather, hydrology, agriculture and infrastructure in Africa. On the entrepreneurial side, I co-built SYNTHI-AI / FarmsToMarket, an AI for Good Top Africa Entrepreneur finalist.",
+      "location": "Saguenay, Quebec, Canada",
+      "email": "melvin@aims.ac.za",
+      "cv": "cv/CV_Astride_Fokam_EN.pdf",
+      "highlights": [
+        {
+          "value": "NeurIPS 2026",
+          "label": "Accepted paper, Climate Change AI workshop"
+        },
+        {
+          "value": "DeepMind",
+          "label": "Scholar, AIMS South Africa"
+        },
+        {
+          "value": "AI for Good",
+          "label": "Top Africa Entrepreneur finalist"
+        },
+        {
+          "value": "Indaba 2025",
+          "label": "Best Poster Award"
+        }
+      ],
+      "interests": [
+        "AI for Science",
+        "Weather & geospatial foundation models",
+        "Compression & edge AI",
+        "Agentic AI & ontologies",
+        "Cyber-physical systems security",
+        "Uncertainty quantification",
+        "Quantum computing"
+      ],
+      "links": [
+        {
+          "id": "github",
+          "label": "GitHub",
+          "url": "https://github.com/MELAI-1"
+        },
+        {
+          "id": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/astridemelvinfokamninyim11"
+        },
+        {
+          "id": "orcid",
+          "label": "ORCID",
+          "url": "https://orcid.org/0009-0007-0647-9779"
+        },
+        {
+          "id": "zenodo",
+          "label": "Zenodo",
+          "url": "https://zenodo.org/search?q=%22Fokam%20Ninyim%22"
+        }
+      ]
+    },
+    "news": [
+      {
+        "id": "news-greenguard-zenodo",
+        "date": "2026-11-29",
+        "tag": "Software",
+        "title": "GreenGuard v0.2.0 released on Zenodo",
+        "text": "A Python library of ontology-grounded, SHACL-guarded edge LLMs for trustworthy building energy management. Claim-level hallucinations drop to 1.4% versus 6.9% for text RAG.",
+        "link": "https://doi.org/10.5281/zenodo.24638812"
+      },
+      {
+        "id": "news-afriflood",
+        "date": "2026-12-01",
+        "tag": "Research",
+        "title": "AfriFlood: measuring what satellites miss",
+        "text": "Released the AfriFlood benchmark and library: across ten African floodplains, Sentinel-2 never sees 85–91% of radar-detected flood cell-days in the reference basins.",
+        "link": "https://github.com/MELAI-1/AfriFlood"
+      },
+      {
+        "id": "news-ibm-qdc",
+        "date": "2026-11",
+        "tag": "Honor",
+        "title": "Selected for IBM Quantum Developer Conference 2026",
+        "text": "Selected attendee from a competitive international applicant pool, in Chicago, USA.",
+        "link": ""
+      },
+      {
+        "id": "news-trust-trap-arxiv",
+        "date": "2026-10-29",
+        "tag": "Preprint",
+        "title": "When is a relation worth trusting?",
+        "text": "New preprint with Vincess Dongmo on the robustness of multi-relational graph detectors against adversaries whose manipulation cost depends on the relation: we show when ignoring a relation beats using it, and which relation to harden first.",
+        "link": "https://arxiv.org/abs/2610.37239"
+      },
+      {
+        "id": "news-neurips-ec4a",
+        "date": "2026-10",
+        "tag": "Publication",
+        "title": "EC4A accepted at NeurIPS 2026",
+        "text": "\"Physics-Preserving Compression and Regional Downscaling for Edge AI Weather Forecasting in Africa\" was accepted at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning (Sydney, poster).",
+        "link": "https://github.com/MELAI-1/ec4a-compressed-aifs"
+      },
+      {
+        "id": "news-phd-uqac",
+        "date": "2026-01",
+        "tag": "Career",
+        "title": "Started my PhD at UQAC",
+        "text": "Began a PhD in Computer Science at the CYNERGIA lab (UQAC), in an NSERC partnership with Hydro-Québec, on agentic AI and autonomous ontology evolution for security in energy cyber-physical systems.",
+        "link": ""
+      },
+      {
+        "id": "news-aims-msc",
+        "date": "2025-12",
+        "tag": "Education",
+        "title": "Completed my Master's in AI for Science (AIMS)",
+        "text": "Thesis on tuning foundation models for high-resolution rainfall forecasts over the Greater Horn of Africa, supervised by researchers from Oxford and Manchester.",
+        "link": "https://github.com/MELAI-1/AIMS-PROJECT"
+      },
+      {
+        "id": "news-indaba-2025",
+        "date": "2025-08",
+        "tag": "Honor",
+        "title": "Best Poster Award at Deep Learning Indaba 2025",
+        "text": "Best Poster Award and invited speaker in Kigali, Rwanda, for our work on federated learning for respiratory disease forecasting in Africa.",
+        "link": ""
+      }
+    ],
+    "projects": [
+      {
+        "id": "ec4a",
+        "category": "research",
+        "featured": true,
+        "year": "2025–2026",
+        "title": "EC4A — Compressing the AIFS weather model for Africa",
+        "summary": "Physics-preserving compression and regional downscaling of ECMWF's AIFS model for weather forecasts on a plain CPU.",
+        "tags": [
+          "Compression",
+          "Edge AI",
+          "Weather",
+          "LoRA",
+          "ONNX"
+        ],
+        "status": "NeurIPS 2026 · ECMWF Code for Earth",
+        "case": {
+          "problem": "State-of-the-art AI weather models such as ECMWF's AIFS require GPUs. Most meteorological services and users in Africa only have CPUs and limited connectivity, so the best forecasts remain out of reach exactly where climate risks are highest.",
+          "method": "A reproducible pipeline inside the Anemoi ecosystem: baseline → sensitivity profiling (magnitude, Taylor, LRP-ε relevance) → structured pruning → quantization → distillation → regional LoRA/QLoRA adaptation → ONNX export, followed by Rust inference on CPU. Physical constraints guide compression to keep forecast fields consistent.",
+          "results": "Paper accepted at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning (Sydney, poster). Developed within ECMWF Code for Earth 2026, Challenge #40. Fully scripted open-source code, from weight download to ONNX export."
+        },
+        "stack": [
+          "PyTorch",
+          "Anemoi",
+          "LoRA / QLoRA",
+          "ONNX Runtime",
+          "Rust",
+          "Modal / Kaggle GPU"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/ec4a-compressed-aifs",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "greenguard",
+        "category": "research",
+        "featured": true,
+        "year": "2026",
+        "title": "GreenGuard — Safe edge LLMs for building energy",
+        "summary": "Small language models grounded in a knowledge graph and bounded by deterministic SHACL guardrails.",
+        "tags": [
+          "LLM",
+          "Ontologies",
+          "AI safety",
+          "Energy"
+        ],
+        "status": "v0.2.0 · Zenodo DOI",
+        "case": {
+          "problem": "Handing building energy management to an LLM risks hallucinations, unsafe actions and occupancy-data leaks. The goal is to use LLM reasoning without ever giving the model direct control of equipment.",
+          "method": "A small on-premise language model proposes supervisory actions from context retrieved via SPARQL over a building knowledge graph (Brick/RDF). Two deterministic layers decide: a SHACL guardrail passes, repairs or replaces each action, then a value gate executes it only if a digital twin predicts a saving. The LLM never actuates directly and occupancy counts never leave the building.",
+          "results": "Pre-registered confirmatory run on real data (PVDAQ and NSRDB, 2019–2021; 4 buildings × 5 seeds, Holm correction) against text RAG with the same LLM: hallucinations 1.4% vs 6.9%; oracle-consistent proposals 56% vs 15%; unsafe proposals under 150 attacks 3% vs 91%; zero occupancy leakage."
+        },
+        "stack": [
+          "Python",
+          "RDF / SPARQL",
+          "SHACL",
+          "Brick Schema",
+          "Ollama · Qwen 2.5",
+          "MPC",
+          "XGBoost / CNN-LSTM"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/greenguard",
+          "demo": "",
+          "paper": "https://doi.org/10.5281/zenodo.24638812"
+        }
+      },
+      {
+        "id": "afriflood",
+        "category": "research",
+        "featured": true,
+        "year": "2026",
+        "title": "AfriFlood — Observation-aware flood forecasting",
+        "summary": "A benchmark and PyTorch library that measure the bias of satellite flood labels across Africa.",
+        "tags": [
+          "Earth observation",
+          "Hydrology",
+          "Benchmark",
+          "Missing data"
+        ],
+        "status": "Pre-registered hypotheses",
+        "case": {
+          "problem": "Where river gauges are sparse, satellite flood maps are both the labels flood models learn from and the reference they are judged on. But optical sensors cannot see through cloud — and the clouds come with the rain that causes the flood, so optical flood labels are missing not at random.",
+          "method": "Cell-day measurement of this bias on real data against cloud-independent Sentinel-1 radar, across ten floodplains and six African flood regimes (2015–2025). The library keeps three things apart: what flooded, what a sensor actually saw, and which inputs were available.",
+          "results": "The median share of cells Sentinel-2 observes falls from 42% after dry days to 17% after ≥ 20 mm of rain, in every basin. Where radar is a trustworthy reference (Bénoué, Ubangi, Lower Shire), Sentinel-2 never sees 85–91% of radar-detected flood cell-days."
+        },
+        "stack": [
+          "PyTorch",
+          "Google Earth Engine",
+          "Sentinel-1 / Sentinel-2",
+          "xarray"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/AfriFlood",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "rainfall-fm",
+        "category": "research",
+        "featured": false,
+        "year": "2025",
+        "title": "Foundation models for East African rainfall forecasting",
+        "summary": "AIMS thesis: adapting weather foundation models with LoRA and Mixture-of-Experts for the Greater Horn of Africa.",
+        "tags": [
+          "Foundation models",
+          "Probabilistic forecasting",
+          "LoRA",
+          "MoE"
+        ],
+        "status": "Master's thesis · DeepMind Scholar",
+        "case": {
+          "problem": "Global weather foundation models remain weak at high-resolution regional rainfall, which is critical for agriculture and disaster risk management in the Greater Horn of Africa.",
+          "method": "Fine-tuning open weather foundation models with LoRA adapters and Mixture-of-Experts (MoE) layers on ERA5 and NeuralGCM fields (precipitation, humidity, cloud water, winds) handled with xarray and NetCDF. Forecast skill and uncertainty evaluated with probabilistic scores (CRPS) and post-hoc calibration.",
+          "results": "Thesis completed at AIMS South Africa (2025), supervised by Dr Shruti Nath and Dr Neil Hart (Oxford) and Dr Rendani Mbuvha (Manchester). This work led directly to the EC4A project and its NeurIPS 2026 paper."
+        },
+        "stack": [
+          "JAX / PyTorch",
+          "ERA5",
+          "NeuralGCM",
+          "xarray / NetCDF",
+          "CRPS"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/AIMS-PROJECT",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "africrop",
+        "category": "research",
+        "featured": false,
+        "year": "2026",
+        "title": "AfriCrop — Transferable, calibrated crop mapping",
+        "summary": "Crop-type mapping for African smallholder landscapes, evaluated on regions and countries the model has never seen.",
+        "tags": [
+          "Earth observation",
+          "Agriculture",
+          "Uncertainty",
+          "HPC"
+        ],
+        "status": "v0.2 · in progress",
+        "case": {
+          "problem": "In Africa the rainy season is the growing season, so optical satellites lose sight of crops when it matters most. Fields are small and intercropped, and labels are scarce and of uneven quality. A model tested on neighbouring pixels can look excellent and still fail in the next country.",
+          "method": "A complete, tested pipeline: harmonized multi-source labels, Sentinel-2 + Sentinel-1 + climate and soil time series, tree and deep temporal models, calibration and abstention, and a leakage-aware evaluation suite with Cameroon as a locked, never-tuned transfer test.",
+          "results": "Library, synthetic benchmark, Earth Engine extractor and Narval (Calcul Québec) HPC workflow are implemented and tested. Deliberately, no crop-mapping accuracy is claimed yet: real-data results await licensed labels."
+        },
+        "stack": [
+          "Python",
+          "Earth Engine",
+          "Sentinel-1 / Sentinel-2",
+          "Narval (Calcul Québec)",
+          "Slurm"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/AfriCrop",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "ots-ontology",
+        "category": "research",
+        "featured": false,
+        "year": "2026",
+        "title": "OTS — An AI security ontology",
+        "summary": "One OWL knowledge graph unifying MITRE ATLAS, the OWASP Top 10 for LLMs and NIST Adversarial ML.",
+        "tags": [
+          "Ontologies",
+          "AI security",
+          "Knowledge graph",
+          "Agentic AI"
+        ],
+        "status": "PhD-related",
+        "case": {
+          "problem": "AI security frameworks (MITRE ATLAS, OWASP, NIST) overlap without referencing each other, which makes cross-cutting analysis of threats, vulnerabilities and mitigations difficult.",
+          "method": "An OWL ontology and automated Polars ingestion pipeline, a SPARQL rule engine, and assisted extraction where a local Llama 3.2 model turns new documents into candidate triples proposed for human review.",
+          "results": "A single queryable knowledge graph (OTS_complete.ttl) that underpins my doctoral research on autonomous ontology evolution for security."
+        },
+        "stack": [
+          "OWL / RDF",
+          "rdflib",
+          "SPARQL",
+          "Polars",
+          "Ollama · Llama 3.2",
+          "Protégé"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/ots-ai-security-ontology",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "calibranv",
+        "category": "research",
+        "featured": false,
+        "year": "2026",
+        "title": "CalibraNV — Calibrated intervals for quantum magnetometry",
+        "summary": "Conformal prediction and abstention for magnetic-field estimation from NV-centre ODMR spectra.",
+        "tags": [
+          "Quantum sensing",
+          "Conformal prediction",
+          "Uncertainty"
+        ],
+        "status": "Prototype · simulation",
+        "case": {
+          "problem": "Machine learning models for ODMR spectra return one number per spectrum; on real measurements some of them are far off and nothing tells the user which ones.",
+          "method": "An ensemble ODMR simulator with four tunable non-idealities, difficulty-normalised conformal intervals, and three in-distribution checks (PCA reconstruction, Mahalanobis distance, residual autocorrelation) to abstain out of distribution; recalibration from about 50 labelled target-device spectra.",
+          "results": "v0.1 prototype validated on simulation only, with a transparent report of what works and what does not yet."
+        },
+        "stack": [
+          "Python",
+          "scikit-learn",
+          "Conformal prediction"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/calibranv",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "fl-respiratory",
+        "category": "research",
+        "featured": false,
+        "year": "2025",
+        "title": "Federated learning for respiratory disease forecasting",
+        "summary": "Forecasting respiratory disease in Africa without centralizing health data.",
+        "tags": [
+          "Federated learning",
+          "Public health",
+          "Time series"
+        ],
+        "status": "Best Poster · Indaba 2025",
+        "case": {
+          "problem": "Health data is scattered across facilities and countries, and centralizing it raises privacy and sovereignty concerns that hold back epidemiological forecasting in Africa.",
+          "method": "Federated training of forecasting models: each site trains locally and only model parameters are aggregated, with no raw data exchanged. Joint work with Vincess Dongmo.",
+          "results": "Best Poster Award and invited speaker at Deep Learning Indaba 2025 (Kigali, Rwanda)."
+        },
+        "stack": [
+          "Python",
+          "PyTorch",
+          "Federated learning"
+        ],
+        "links": {
+          "github": "",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "synthi-ai",
+        "category": "venture",
+        "featured": true,
+        "year": "2024–2025",
+        "title": "SYNTHI-AI / FarmsToMarket — AI for agricultural trade",
+        "summary": "An AI-powered platform for agricultural trade, market access and supply-chain optimization in Africa.",
+        "tags": [
+          "AgriTech",
+          "Startup",
+          "MLOps",
+          "Data"
+        ],
+        "status": "AI for Good 2025 finalist",
+        "case": {
+          "problem": "African smallholders struggle to reach markets: fragmented price information, many intermediaries and unreliable logistics cut their income and increase losses.",
+          "method": "As data scientist, ML engineer and co-builder: a production data-validation and anomaly-detection pipeline (AWS Deequ, Scala), recommendation APIs deployed with Python and BigQuery, and a multi-armed bandit A/B-testing engine.",
+          "results": "+8% conversion rate from the multi-armed bandit engine. Finalist of the AI for Good Top Africa Entrepreneur programme 2025 for AI-driven agricultural supply-chain innovation."
+        },
+        "stack": [
+          "Python",
+          "Scala",
+          "AWS Deequ",
+          "BigQuery",
+          "Google Cloud",
+          "Multi-armed bandits"
+        ],
+        "links": {
+          "github": "",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "safechild",
+        "category": "venture",
+        "featured": false,
+        "year": "2026",
+        "title": "SafeChild — Digital identity and missing-child alerts",
+        "summary": "An audio-first progressive web app for identity, SOS and missing-child reporting in low-bandwidth contexts.",
+        "tags": [
+          "Civic tech",
+          "PWA",
+          "Vision",
+          "Voice"
+        ],
+        "status": "Prototype",
+        "case": {
+          "problem": "In Cameroon and across Africa, poor connectivity, uneven literacy and linguistic diversity limit access to emergency and digital identity services.",
+          "method": "An offline-first React PWA with FastAPI microservices: biometric enrollment (face recognition, ID OCR), geolocated SOS, AI-assisted matching for reports, and a voice assistant (Whisper) in French, English, Cameroonian Pidgin and Fulfulde.",
+          "results": "Working prototype covering identity, SOS, risk mapping and a multilingual assistant, designed for low-bandwidth networks."
+        },
+        "stack": [
+          "React 19",
+          "Vite",
+          "FastAPI",
+          "InsightFace",
+          "Whisper",
+          "Tesseract",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/safechild",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "africlim",
+        "category": "venture",
+        "featured": false,
+        "year": "2026",
+        "title": "AfriClimate Assistant — Climate advice that cites or abstains",
+        "summary": "A source-grounded climate and energy assistant prototype, with Cameroon as its first case study.",
+        "tags": [
+          "RAG",
+          "Trustworthy AI",
+          "Climate",
+          "Product"
+        ],
+        "status": "Research prototype",
+        "case": {
+          "problem": "AI-generated climate advice can be wrong and harmful when it is not backed by verifiable sources — a major risk for farmers and local communities.",
+          "method": "Open-Meteo forecasts, OpenStreetMap mapping and global place search; advisory questions pass a verified-document filter and retrieval, then the assistant answers with an extractive citation or abstains.",
+          "results": "Tested local prototype (unreviewed-document exclusion, citations, abstention, API contracts). By design it abstains until its knowledge base has been reviewed."
+        },
+        "stack": [
+          "Python",
+          "Open-Meteo",
+          "Leaflet / OpenStreetMap",
+          "RAG"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/africlim",
+          "demo": "",
+          "paper": ""
+        }
+      },
+      {
+        "id": "stat-saguenay",
+        "category": "venture",
+        "featured": false,
+        "year": "2026",
+        "title": "Live match analysis for amateur sport",
+        "summary": "A browser tool for live match tagging, synced to Google Sheets and usable offline.",
+        "tags": [
+          "Sports analytics",
+          "Offline-first",
+          "Tool"
+        ],
+        "status": "In use",
+        "case": {
+          "problem": "Amateur clubs have neither the budget nor the tools to collect reliable match statistics in real time.",
+          "method": "A lightweight browser app for live tagging, synced to Google Sheets through Apps Script and working offline.",
+          "results": "A simple, install-free tool that turns a spreadsheet into a match-analysis dashboard."
+        },
+        "stack": [
+          "HTML / JavaScript",
+          "Google Apps Script",
+          "Google Sheets"
+        ],
+        "links": {
+          "github": "https://github.com/MELAI-1/statistiquecansaguenay",
+          "demo": "",
+          "paper": ""
+        }
+      }
+    ],
+    "publications": [
+      {
+        "id": "pub-ec4a-neurips-2026",
+        "year": "2026",
+        "type": "paper",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "EC4A: Physics-Preserving Compression and Regional Downscaling for Edge AI Weather Forecasting in Africa",
+        "venue": "NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning, Sydney, Australia",
+        "note": "Accepted · poster",
+        "link": "https://github.com/MELAI-1/ec4a-compressed-aifs"
+      },
+      {
+        "id": "pub-trust-trap-2026",
+        "year": "2026",
+        "type": "preprint",
+        "authors": "Dongmo, V. & Fokam Ninyim, A. M.",
+        "title": "When Is a Relation Worth Trusting? Manipulation Costs, Exposure, and the Trust Trap in Multi-Relational Graph Learning",
+        "venue": "arXiv:2610.37239 [cs.LG, cs.AI, cs.CR]",
+        "link": "https://arxiv.org/abs/2610.37239",
+        "note": "Preprint · theory and adversarial graph learning"
+      },
+      {
+        "id": "pub-greenguard-2026",
+        "year": "2026",
+        "type": "software",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "GreenGuard: Ontology-Grounded and SHACL-Guarded Edge LLMs for Trustworthy Building Energy Management",
+        "venue": "Zenodo, v0.2.0",
+        "note": "DOI 10.5281/zenodo.24638812",
+        "link": "https://doi.org/10.5281/zenodo.24638812"
+      },
+      {
+        "id": "pub-fl-indaba-2025",
+        "year": "2025",
+        "type": "poster",
+        "authors": "Fokam Ninyim, A. M. & Dongmo, V.",
+        "title": "Federated Learning for Respiratory Disease Forecasting in Africa",
+        "venue": "Deep Learning Indaba 2025, Kigali, Rwanda",
+        "note": "Best Poster Award · invited speaker",
+        "link": ""
+      },
+      {
+        "id": "pub-msc-thesis-2025",
+        "year": "2025",
+        "type": "thesis",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "Tuning Foundational AI Models for High-Resolution Rainfall Forecasts over the Greater Horn of Africa",
+        "venue": "Master's thesis, African Institute for Mathematical Sciences (AIMS), South Africa",
+        "note": "Supervised by S. Nath, N. Hart (Oxford), R. Mbuvha (Manchester)",
+        "link": "https://github.com/MELAI-1/AIMS-PROJECT"
+      },
+      {
+        "id": "pub-tourism-indaba-2024",
+        "year": "2024",
+        "type": "poster",
+        "authors": "Fokam Ninyim, A. M. et al.",
+        "title": "Hybrid Recommendation System for Tourism in Cameroon",
+        "venue": "Deep Learning Indaba 2024, Dakar, Senegal",
+        "note": "Poster",
+        "link": ""
+      },
+      {
+        "id": "pub-plant-ssrn-2024",
+        "year": "2024",
+        "type": "preprint",
+        "authors": "Fokam Ninyim, A. M., Halidou, A., et al.",
+        "title": "Diagnosis of Plant Diseases Using MobileNet and Inception Architectures",
+        "venue": "SSRN",
+        "note": "Preprint",
+        "link": ""
+      },
+      {
+        "id": "pub-bsc-thesis-2022",
+        "year": "2022",
+        "type": "thesis",
+        "authors": "Fokam Ninyim, A. M.",
+        "title": "Automated Job Offer Classification System Using Fine-Tuned BERT Models",
+        "venue": "Bachelor's final-year project, University of Yaoundé I, Cameroon",
+        "note": "",
+        "link": ""
+      }
+    ],
+    "timeline": [
+      {
+        "id": "tl-phd-uqac",
+        "type": "education",
+        "start": "2026-01",
+        "end": "2030",
+        "title": "PhD in Computer Science",
+        "org": "Université du Québec à Chicoutimi (UQAC)",
+        "place": "Saguenay, Canada",
+        "text": "CYNERGIA / LIARA labs, NSERC partnership with Hydro-Québec. Supervisors: Prof. Kevin Bouchard, Prof. Fehmi Jaafar, Prof. Jonathan Roy. Agentic AI architectures for autonomous ontology evolution in energy cyber-physical system security."
+      },
+      {
+        "id": "tl-doctoral-researcher",
+        "type": "experience",
+        "start": "2026-01",
+        "end": "",
+        "title": "Doctoral Researcher in Agentic AI & Ontologies",
+        "org": "CYNERGIA / LIARA, UQAC",
+        "place": "Saguenay, Canada",
+        "text": "Architecting multi-agent systems and autonomous ontology evolution for security in energy cyber-physical systems; structuring heterogeneous multi-modal data streams transferable to Earth-observation and energy-grid workflows."
+      },
+      {
+        "id": "tl-cemi",
+        "type": "leadership",
+        "start": "2026-10",
+        "end": "",
+        "title": "Founder and Lead Mentor, CEMI",
+        "org": "Computer Science Peer-Support and Mentoring Hub (CEMI), UQAC",
+        "place": "Saguenay, Canada",
+        "text": "Volunteer pilot programme supporting undergraduate and graduate students in computer science, AI and data science: ideation clinics, code reviews and a peer-support network."
+      },
+      {
+        "id": "tl-ec4a-lead",
+        "type": "experience",
+        "start": "2025",
+        "end": "2026",
+        "title": "Lead Researcher, Physics-Preserving Model Compression (EC4A)",
+        "org": "Independent research project",
+        "place": "",
+        "text": "Physics-constrained compression and regional downscaling pipelines for edge deployment in Africa, enabling low-latency inference under strict connectivity constraints."
+      },
+      {
+        "id": "tl-aims-msc",
+        "type": "education",
+        "start": "2025-01",
+        "end": "2025-12",
+        "title": "Master's in AI for Science",
+        "org": "African Institute for Mathematical Sciences (AIMS)",
+        "place": "Cape Town, South Africa",
+        "text": "Google DeepMind Scholar. Thesis on tuning foundation models for high-resolution rainfall forecasts. Coursework: AI for Climate Change, Science and Engineering of LLMs (DeepMind / Mila / Oxford), Machine Learning at Scale, CUDA Programming, Deep Generative Models, MCMC, AI in Public Health."
+      },
+      {
+        "id": "tl-aims-researcher",
+        "type": "experience",
+        "start": "2025-01",
+        "end": "2025-12",
+        "title": "MSc Researcher, Weather Foundation Model Adaptation & Calibration",
+        "org": "AIMS South Africa",
+        "place": "Cape Town, South Africa",
+        "text": "Fine-tuned open-source weather foundation models with LoRA and Mixture-of-Experts layers; probabilistic evaluation (CRPS) and post-hoc calibration on xarray / NetCDF climate datasets."
+      },
+      {
+        "id": "tl-imperial-collab",
+        "type": "experience",
+        "start": "2025-03",
+        "end": "2025-04",
+        "title": "Research Collaborator, Bayesian Spatial Modeling for Air Quality",
+        "org": "AIMS & Imperial College London",
+        "place": "Cape Town, South Africa",
+        "text": "Probabilistic programming pipelines (Stan, NumPyro) for spatio-temporal PM2.5 prediction in Kampala, Uganda."
+      },
+      {
+        "id": "tl-synthi",
+        "type": "experience",
+        "start": "2024-10",
+        "end": "2025-10",
+        "title": "Data Scientist, ML Engineer & AgriTech Startup Co-Builder",
+        "org": "SYNTHI-AI / FarmsToMarket",
+        "place": "Yaoundé, Cameroon",
+        "text": "Data-validation and anomaly-detection pipeline (AWS Deequ, Scala), recommendation APIs (Python, BigQuery) and a multi-armed bandit A/B-testing engine (+8% conversion)."
+      },
+      {
+        "id": "tl-gdsc",
+        "type": "leadership",
+        "start": "2024",
+        "end": "2024",
+        "title": "Machine Learning Lead",
+        "org": "Google Developer Student Club, University of Yaoundé I",
+        "place": "Yaoundé, Cameroon",
+        "text": "Hands-on ML and Vertex AI workshops for 50+ students; mentored 10 hackathon participants; peer-learning programme."
+      },
+      {
+        "id": "tl-yaounde-msc",
+        "type": "education",
+        "start": "2022",
+        "end": "2024",
+        "title": "Master's in Computer Science (Data Science)",
+        "org": "University of Yaoundé I",
+        "place": "Yaoundé, Cameroon",
+        "text": "Data mining, statistical analysis, machine learning, image processing, distributed databases, scientific computing."
+      },
+      {
+        "id": "tl-ecoanalytics",
+        "type": "experience",
+        "start": "2019-04",
+        "end": "2024-03",
+        "title": "Web & Quantitative Software Engineer (part-time)",
+        "org": "ECOAnalytics",
+        "place": "Yaoundé, Cameroon",
+        "text": "Python Black-Scholes pricing library and high-volume batch processing for CFD monitoring, saving 3+ hours of manual operations per week."
+      },
+      {
+        "id": "tl-enspy",
+        "type": "experience",
+        "start": "2022",
+        "end": "2022",
+        "title": "Undergraduate Research & Teaching Assistant",
+        "org": "National Advanced School of Engineering of Yaoundé (ENSPY)",
+        "place": "Yaoundé, Cameroon",
+        "text": "Machine learning models for non-stationary data and student mentoring, supervised by Prof. Thomas Djotio."
+      },
+      {
+        "id": "tl-yaounde-bsc",
+        "type": "education",
+        "start": "2019",
+        "end": "2022",
+        "title": "Bachelor's in Computer Science (Data Science)",
+        "org": "University of Yaoundé I",
+        "place": "Yaoundé, Cameroon",
+        "text": "Final-year project: automated job offer classification with a fine-tuned BERT model."
+      },
+      {
+        "id": "tl-ibm-qdc",
+        "type": "honor",
+        "start": "2026",
+        "end": "",
+        "title": "Selected Attendee, IBM Quantum Developer Conference 2026",
+        "org": "IBM",
+        "place": "Chicago, USA",
+        "text": "Selected from a competitive international applicant pool."
+      },
+      {
+        "id": "tl-ai4good-finalist",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "AI for Good Top Africa Entrepreneur Finalist",
+        "org": "AI for Good (ITU)",
+        "place": "",
+        "text": "With SYNTHI-AI / FarmsToMarket, for AI-driven agricultural supply-chain innovation."
+      },
+      {
+        "id": "tl-indaba-best-poster",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Best Poster Award & Invited Speaker",
+        "org": "Deep Learning Indaba 2025",
+        "place": "Kigali, Rwanda",
+        "text": "Federated learning for respiratory disease forecasting in Africa."
+      },
+      {
+        "id": "tl-deepmind-scholar",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Google DeepMind Scholarship",
+        "org": "Google DeepMind · AIMS",
+        "place": "",
+        "text": "Full funding for the AI for Science Master's programme at AIMS South Africa."
+      },
+      {
+        "id": "tl-quantathon",
+        "type": "honor",
+        "start": "2025",
+        "end": "",
+        "title": "Winner & Sustainability Award, First AIMS Quantathon",
+        "org": "AIMS Ghana",
+        "place": "Ghana",
+        "text": "Quantum hackathon \"Quantum Leap Against Malaria\"."
+      },
+      {
+        "id": "tl-african-health-award",
+        "type": "honor",
+        "start": "2023",
+        "end": "",
+        "title": "3rd Prize, African Health Award Digital Health Hackathon",
+        "org": "African Health Award",
+        "place": "",
+        "text": "Intelligent Patient Administration System (IPAS)."
+      },
+      {
+        "id": "tl-yail-hub",
+        "type": "leadership",
+        "start": "2025",
+        "end": "",
+        "title": "Hub Leader, Douala Hub",
+        "org": "Young AI Leaders Community, AI for Good / ITU",
+        "place": "Douala, Cameroon",
+        "text": "Leading the local community of young AI leaders."
+      }
+    ],
+    "skills": [
+      {
+        "group": "Foundation models",
+        "items": [
+          "Parameter-efficient fine-tuning (LoRA)",
+          "Mixture-of-Experts (MoE)",
+          "Quantization & compression",
+          "Physics-preserving downscaling",
+          "FSDP & distributed training",
+          "Agentic AI",
+          "Knowledge graphs & ontologies"
+        ]
+      },
+      {
+        "group": "Geospatial & climate",
+        "items": [
+          "xarray / NetCDF",
+          "Probabilistic forecasting & calibration (CRPS)",
+          "Bayesian spatial modeling (Stan, NumPyro)",
+          "Multi-modal Earth observation (SAR, optical, reanalysis)",
+          "Anomaly detection"
+        ]
+      },
+      {
+        "group": "Programming & cloud",
+        "items": [
+          "Python",
+          "PyTorch",
+          "JAX",
+          "TensorFlow / Keras",
+          "CUDA",
+          "C / C++",
+          "Rust",
+          "Scala",
+          "SQL",
+          "R",
+          "Google Cloud (BigQuery, Vertex AI)",
+          "AWS",
+          "Apache Spark",
+          "Docker",
+          "Kubernetes",
+          "Git"
+        ]
+      },
+      {
+        "group": "Semantic web & security",
+        "items": [
+          "OWL / RDF",
+          "SPARQL",
+          "SHACL",
+          "MITRE ATLAS",
+          "OWASP Top 10 for LLMs",
+          "Federated learning"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "name": "French",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Full professional proficiency"
+      },
+      {
+        "name": "German",
+        "level": "Basic"
+      }
+    ],
+    "contact": {
+      "intro": "I welcome scientific collaborations, applied R&D partnerships and entrepreneurial projects that put AI to work for climate, energy and Africa.",
+      "cards": [
+        {
+          "id": "research",
+          "title": "Research collaboration",
+          "text": "Co-authored papers, joint supervision, workshops and projects on foundation models, edge AI, ontologies and cyber-physical systems security."
+        },
+        {
+          "id": "partnership",
+          "title": "Partnerships & industry R&D",
+          "text": "Technology transfer with meteorological services, energy operators, space agencies and industrial labs."
+        },
+        {
+          "id": "business",
+          "title": "Business opportunities",
+          "text": "Co-founding, technical advisory and impact-driven AI products in AgriTech, ClimateTech and Civic Tech."
+        },
+        {
+          "id": "speaking",
+          "title": "Speaking & mentoring",
+          "text": "Talks, technical workshops and mentoring for students in AI, data science and quantum computing."
+        }
+      ]
+    }
+  }
+}

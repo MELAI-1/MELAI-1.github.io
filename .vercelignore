@@ -1,0 +1,7 @@
+.github
+.agent
+update_agent.py
+requirements.txt
+README.md
+__pycache__
+.claude
