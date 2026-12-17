@@ -316,7 +316,10 @@
             <button type="button" class="chip rounded-full border border-line px-4 py-2 text-sm transition hover:border-ink" data-filter="venture" aria-pressed="false" data-i18n="filter_venture">Entrepreneuriat</button>
           </div>
         </header>
-        <div id="projectGrid" class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite"></div>
+        <div id="projectGrid" class="mt-12 grid gap-5 sm:grid-cols-2" aria-live="polite"></div>
+        <div class="mt-8 flex justify-center">
+          <button id="projectMore" type="button" class="chip hidden rounded-full border border-line px-5 py-2.5 text-sm font-semibold transition hover:border-ink" aria-expanded="false"></button>
+        </div>
       </div>
     </section>
 
@@ -329,7 +332,12 @@
             <h2 class="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl" data-i18n="pubs_title"></h2>
             <p class="mt-4 max-w-sm text-muted" data-i18n="pubs_lead"></p>
           </header>
-          <ol id="pubList" class="divide-y divide-line border-y border-line lg:col-span-8"></ol>
+          <div class="lg:col-span-8">
+            <ol id="pubList" class="divide-y divide-line border-y border-line"></ol>
+            <div class="mt-6 flex justify-center">
+              <button id="pubMore" type="button" class="chip hidden rounded-full border border-line px-5 py-2.5 text-sm font-semibold transition hover:border-ink" aria-expanded="false"></button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
