@@ -12,6 +12,8 @@
     data: null,
     lang: 'fr',
     projectFilter: 'all',
+    showAllProjects: false,
+    showAllPublications: false,
     timelineFilter: 'all',
     openProject: null
   };
@@ -162,27 +164,42 @@
   }
 
   function renderProjects() {
-    const list = sortedProjects().filter((p) => state.projectFilter === 'all' || p.category === state.projectFilter);
+    const filtered = sortedProjects().filter((p) => state.projectFilter === 'all' || p.category === state.projectFilter);
+    const limit = 6;
+    const list = state.projectFilter === 'all' && !state.showAllProjects ? filtered.slice(0, limit) : filtered;
     $$('#projectFilters [data-filter]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === state.projectFilter)));
     $('#projectGrid').innerHTML = list.map((p, i) => {
       const isR = p.category === 'research';
+      const visual = p.image
+        ? `<img class="absolute inset-0 h-full w-full object-cover" src="${esc(safeUrl(p.image))}" alt="" loading="lazy">`
+        : `<div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_25%,rgba(147,175,250,.95),transparent_28%),linear-gradient(135deg,#17233d_0%,#344d80_58%,#b8c7eb_58%,#e8edfa_100%)] ${isR ? '' : 'saturate-[.72]'}"></div>
+           <div class="absolute inset-0 opacity-25 [background-image:linear-gradient(rgba(255,255,255,.35)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.35)_1px,transparent_1px)] [background-size:24px_24px]"></div>
+           <span class="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-[.18em] text-white/85">${esc((p.tags || [isR ? 'Research' : 'Venture'])[0])}</span>`;
       return `
-      <article class="reveal card-spot group relative flex flex-col rounded-2xl border border-line bg-surface p-6 hover:border-ink/40 hover:shadow-[0_18px_40px_-24px_rgba(17,24,39,.35)]" style="--rd:${Math.min(i, 8) * 35}ms">
-        <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider">
-          <span class="inline-flex items-center gap-1.5 ${isR ? 'text-accent' : 'text-amber-700 dark:text-amber-400'}">
-            <span class="h-1.5 w-1.5 rounded-full ${isR ? 'bg-accent' : 'bg-amber-600 dark:bg-amber-400'}"></span>${esc(t(isR ? 'cat_research' : 'cat_venture'))}
-          </span>
-          <span class="text-muted">${esc(p.year)}</span>
+      <article class="reveal card-spot group relative overflow-hidden rounded-2xl border border-line bg-surface hover:border-ink/40 hover:shadow-[0_18px_40px_-24px_rgba(17,24,39,.35)]" style="--rd:${Math.min(i, 8) * 35}ms">
+        <div class="relative aspect-[16/7] overflow-hidden">${visual}</div>
+        <div class="flex flex-col p-6">
+          <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider">
+            <span class="inline-flex items-center gap-1.5 ${isR ? 'text-accent' : 'text-amber-700 dark:text-amber-400'}">
+              <span class="h-1.5 w-1.5 rounded-full ${isR ? 'bg-accent' : 'bg-amber-600 dark:bg-amber-400'}"></span>${esc(t(isR ? 'cat_research' : 'cat_venture'))}
+            </span>
+            <span class="text-muted">${esc(p.year)}</span>
+          </div>
+          <h3 class="mt-4 font-serif text-[1.4rem] font-medium leading-tight">
+            <button type="button" class="text-left after:absolute after:inset-0 after:rounded-2xl focus:outline-none focus-visible:after:ring-2 focus-visible:after:ring-accent" data-open="${esc(p.id)}" aria-haspopup="dialog">${esc(p.title)}</button>
+          </h3>
+          <p class="mt-3 text-[15px] leading-relaxed text-muted">${esc(p.summary)}</p>
+          ${p.status ? `<p class="mt-4 font-mono text-[11px] text-ink/70">${esc(p.status)}</p>` : ''}
+          <ul class="mt-4 flex flex-wrap gap-1.5">${(p.tags || []).map((tg) => `<li class="rounded border border-line px-2 py-0.5 font-mono text-[10.5px] text-muted">${esc(tg)}</li>`).join('')}</ul>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">${esc(t('read_case'))}${icon('arrow', 'h-4 w-4 transition group-hover:translate-x-0.5')}</span>
         </div>
-        <h3 class="mt-4 font-serif text-[1.4rem] font-medium leading-tight">
-          <button type="button" class="text-left after:absolute after:inset-0 after:rounded-2xl focus:outline-none focus-visible:after:ring-2 focus-visible:after:ring-accent" data-open="${esc(p.id)}" aria-haspopup="dialog">${esc(p.title)}</button>
-        </h3>
-        <p class="mt-3 flex-1 text-[15px] leading-relaxed text-muted">${esc(p.summary)}</p>
-        ${p.status ? `<p class="mt-4 font-mono text-[11px] text-ink/70">${esc(p.status)}</p>` : ''}
-        <ul class="mt-4 flex flex-wrap gap-1.5">${(p.tags || []).map((tg) => `<li class="rounded border border-line px-2 py-0.5 font-mono text-[10.5px] text-muted">${esc(tg)}</li>`).join('')}</ul>
-        <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">${esc(t('read_case'))}${icon('arrow', 'h-4 w-4 transition group-hover:translate-x-0.5')}</span>
       </article>`;
     }).join('');
+    const more = $('#projectMore');
+    const showMore = state.projectFilter === 'all' && filtered.length > limit;
+    more.classList.toggle('hidden', !showMore);
+    more.textContent = t(state.showAllProjects ? 'show_less' : 'show_all_projects');
+    more.setAttribute('aria-expanded', String(state.showAllProjects));
   }
 
   /* ---------- CASE STUDY MODAL ---------- */
@@ -247,7 +264,9 @@
   function renderPublications() {
     const pubs = [...L().publications].map((p, i) => ({ p, i }))
       .sort((a, b) => String(b.p.year).localeCompare(String(a.p.year)) || a.i - b.i).map((x) => x.p);
-    $('#pubList').innerHTML = pubs.map((p) => `
+    const limit = 6;
+    const visible = state.showAllPublications ? pubs : pubs.slice(0, limit);
+    $('#pubList').innerHTML = visible.map((p) => `
       <li class="grid gap-2 py-6 sm:grid-cols-[5rem_1fr] sm:gap-6">
         <div class="flex items-center gap-3 sm:block">
           <span class="font-mono text-sm text-ink">${esc(p.year)}</span>
@@ -262,6 +281,10 @@
           ${p.note ? `<p class="mt-2 font-mono text-[11px] text-accent">${esc(p.note)}</p>` : ''}
         </div>
       </li>`).join('');
+    const more = $('#pubMore');
+    more.classList.toggle('hidden', pubs.length <= limit);
+    more.textContent = t(state.showAllPublications ? 'show_less' : 'show_all_publications');
+    more.setAttribute('aria-expanded', String(state.showAllPublications));
   }
 
   /* ---------- TIMELINE ---------- */
@@ -593,6 +616,16 @@
       if (!b) return;
       state.projectFilter = b.dataset.filter;
       renderProjects();
+      refreshMotion();
+    });
+    $('#projectMore').addEventListener('click', () => {
+      state.showAllProjects = !state.showAllProjects;
+      renderProjects();
+      refreshMotion();
+    });
+    $('#pubMore').addEventListener('click', () => {
+      state.showAllPublications = !state.showAllPublications;
+      renderPublications();
       refreshMotion();
     });
     $('#projectGrid').addEventListener('click', (e) => {
