@@ -114,7 +114,7 @@
       </li>`;
     }).join('');
 
-    // Animated counters (computed from the data, so they stay true after agent updates)
+    // Animated counters (computed from data.json, so they stay accurate after every content edit)
     const D = L();
     const stats = [
       ['projects', D.projects.length],

@@ -1,7 +1,5 @@
-.github
-.agent
-update_agent.py
-requirements.txt
-README.md
 __pycache__
 .claude
+README.md
+UPDATING.md
+check_data.py
