@@ -59,7 +59,9 @@ python -m http.server 8000                               # puis http://localhost
 
 ## Modifier le contenu à la main
 
-Tout est dans `data.json`. Règle d'or : chaque entrée existe dans `fr` **et** `en` avec le **même `id`**.
+👉 **Guide pas à pas : [MISE_A_JOUR.md](MISE_A_JOUR.md)** (recettes prêtes à copier, et `python check_data.py` pour vérifier avant de publier).
+
+Tout est dans `data.json`. Règle d’or : chaque entrée existe dans `fr` **et** `en` avec le **même `id`**.
 Dates : `AAAA-MM-JJ`, `AAAA-MM` ou `AAAA` (formatées automatiquement selon la langue).
 Catégories de projets : `research` | `venture`. Types de parcours : `experience` | `education` | `honor` | `leadership`.
 Une étude de cas est accessible directement par URL : `/#project=greenguard`.
